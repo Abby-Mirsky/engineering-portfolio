@@ -834,3 +834,11 @@
     transition: none;
   }
 }
+
+/* Vertical (Shorts) video: centered 9:16 frame, no black bars */
+.pj-video--vertical {
+  aspect-ratio: 9 / 16;
+  width: min(100%, 360px);
+  margin-left: auto;
+  margin-right: auto;
+}
