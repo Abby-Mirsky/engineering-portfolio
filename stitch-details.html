@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Project Details</title>
-  <meta name="description" content="">
+  <title>Stitch Animatronic | Abby Mirsky</title>
+  <meta name="description" content="An animatronic that follows your face, waves back and answers in its own voice. Personal project, Summer 2026.">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -26,14 +26,8 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: SnapFolio
-  * Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
-  * Updated: Jul 21 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!-- Project page components -->
+  <link href="assets/css/project.css" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
@@ -71,132 +65,519 @@
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li class="current">Portfolio Details</li>
+            <li class="current">Stitch Animatronic</li>
           </ol>
         </nav>
       </div>
     </div><!-- End Page Title -->
 
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
+    <section class="section pj-page">
+      <div class="container">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-<div class="row gy-4">
-
-  <!-- LEFT COLUMN — SLIDER -->
-  <div class="col-lg-8">
-    <div class="portfolio-details-slider swiper init-swiper">
-
-      <script type="application/json" class="swiper-config">
-        {
-          "loop": true,
-          "speed": 600,
-          "autoplay": {
-            "delay": 5000
-          },
-          "slidesPerView": "auto",
-          "pagination": {
-            "el": ".swiper-pagination",
-            "type": "bullets",
-            "clickable": true
-          }
-        }
-      </script>
-
-      <div class="swiper-wrapper align-items-center">
-
-
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/stitch/stitch.1.jpeg" class="img-fluid" loading="lazy">
+        <!-- ===== 1. Video, title, summary ===== -->
+        <div class="pj-wide" style="margin-top:32px">
+          <div class="pj-video">
+            <iframe src="https://www.youtube.com/embed/CXu_xCpbTe4" title="Animatronic demo video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+          </div>
         </div>
-
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/stitch/stitch.2.jpeg" class="img-fluid" loading="lazy">
-        </div>
-
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/stitch/stitch.3.jpeg" class="img-fluid" loading="lazy">
-        </div>
-
-      
-
-
-      </div>
-
-      <div class="swiper-pagination"></div>
-    </div>
-  </div> <!-- ✅ THIS closes the slider column correctly -->
-
-  <!-- RIGHT COLUMN — PROJECT INFO -->
-  <div class="col-lg-4">
-    <div class="portfolio-info" data-aos="fade-left" data-aos-delay="200">
-      <h3>Project Information</h3>
-      <ul>
-        <li><strong>Category</strong>: Robotics</li>
-        <li><strong>Project timeline</strong>: June-August 2026</li>
-      </ul>
-    </div>
-
-</div>
-
-
-
-          <div class="col-lg-12">
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-                <h2>Project Overview</h2>
-                <p>This project was an independent build: I designed, fabricated, and programmed a ~1.5-foot interactive animatronic replica of Disney's Stitch as a portfolio piece for themed entertainment and character engineering.</p>
-                <p>The full development pipeline included the following: CAD design and 3D printing of the mechanical structure, servo-driven motion control, circuit wiring, and embedded Python software running on a Raspberry Pi.</p>
-                <p>Ultimately, I built a character that tracks faces via computer vision, responds to waves with matching gestures, and reacts to voice cues with a synthesized, Stitch-style voice generated in real time.</p>
-                
-                <div style="margin-top: 20px;">
-                  <iframe width="560" height="315" src="https://www.youtube.com/embed/CXu_xCpbTe4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-
-                <div class="features mt-4">
-                  <h3>Skills</h3>
-                  <div class="row gy-3">
-                    <div class="col-md-6">
-                      <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
-                        <i class="bi bi-camera-video-fill"></i>
-                        <h4>Computer Vision</h4>
-                        <p>OpenCV-based face tracking and wave detection running on a Raspberry Pi camera feed.</p>
-                      </div>
-                    </div>
-
-                    <div class="col-md-6">
-                      <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
-                        <i class="bi bi-gear-fill"></i>
-                        <h4>Servo Motion Control</h4>
-                        <p>10-servo PWM control system for head pan/tilt and arm wave-response gestures.</p>
-                      </div>
-                    </div>
-
-                    <div class="col-md-6">
-                      <div class="feature-item" data-aos="fade-up" data-aos-delay="600">
-                        <i class="bi bi-mic-fill"></i>
-                        <h4>Voice Recognition & Synthesis</h4>
-                        <p>Offline speech recognition triggering a procedurally generated, character-accurate voice.</p>
-                      </div>
-                    </div>
-
-                    <div class="col-md-6">
-                      <div class="feature-item" data-aos="fade-up" data-aos-delay="700">
-                        <i class="bi bi-shield-check"></i>
-                        <h4>CAD & Fabrication</h4>
-                        <p>3D-printed mechanical structure with hand-finished felt skin over the character shell.</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-            </div>
+        <div class="pj-col">
+          <p class="pj-caption" style="text-align:center">Demo video.</p>
+          <h1 class="pj-title">Stitch Animatronic</h1>
+          <div class="pj-summary">
+            <i class="bi bi-lightbulb" aria-hidden="true"></i>
+            <p>An animatronic that follows your face, waves back and answers in its own voice.</p>
           </div>
 
+          <ul class="pj-snapshot" aria-label="Project snapshot">
+            <li><span class="pj-k">Type</span><span class="pj-v">Personal project</span></li>
+            <li><span class="pj-k">Date</span><span class="pj-v">Summer 2026</span></li>
+            <li><span class="pj-k">Size</span><span class="pj-v">About 1.5 ft tall</span></li>
+            <li><span class="pj-k">Tools</span><span class="pj-v">SolidWorks, 3D printing, Raspberry Pi 4</span></li>
+            <li><span class="pj-k">My focus</span><span class="pj-v">Mechanical design, wiring and integration</span></li>
+          </ul>
+        </div>
+
+        <nav class="pj-menu" aria-label="On this page">
+          <ul>
+            <li><a href="#problem">Problem</a></li>
+            <li><a href="#criteria">Criteria</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#decisions">Decisions</a></li>
+            <li><a href="#engineering">Engineering</a></li>
+            <li><a href="#iterations">Iterations</a></li>
+            <li><a href="#takeaways">Takeaways</a></li>
+            <li><a href="#photos">Photos</a></li>
+          </ul>
+        </nav>
+
+        <!-- ===== 3. The Problem ===== -->
+        <div id="problem" class="pj-col pj-section">
+          <h2>The Problem</h2>
+          <div class="pj-split">
+            <p>I wanted a character that notices people. It had to follow a face, wave back and answer in its own voice, in a body about 1.5 ft tall.</p>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/stitch/stitch.1.jpeg" alt="The finished animatronic, a blue furry figure about 1.5 ft tall, sitting on a counter with its cables behind it." loading="lazy">
+              <figcaption>The finished animatronic.</figcaption>
+            </figure>
+          </div>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <tbody>
+                <tr><th scope="row">Type</th><td>Personal project, Summer 2026</td></tr>
+                <tr><th scope="row">Brain</th><td>Raspberry Pi 4</td></tr>
+                <tr><th scope="row">Motion</th><td>Four servos: head pan, head tilt, shoulder and wrist</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== 4. Key Design Criteria ===== -->
+        <div id="criteria" class="pj-col pj-section">
+          <h2>Key Design Criteria</h2>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <thead><tr><th scope="col">Need</th><th scope="col">How the design meets it</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Follow a face</th><td>A camera on the Pi, with face tracking</td></tr>
+                <tr><th scope="row">Wave back</th><td>A shoulder servo and a wrist servo in one arm</td></tr>
+                <tr><th scope="row">Answer in its own voice</th><td>A microphone, amplifier and speaker on the Pi</td></tr>
+                <tr><th scope="row">Fit in about 1.5 ft</th><td>Printed parts designed around an off-the-shelf pan-tilt bracket</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== 5. The Solution ===== -->
+        <div id="solution" class="pj-col pj-section">
+          <h2>The Solution</h2>
+          <div class="pj-split pj-split--reverse">
+            <ul>
+              <li>One Raspberry Pi 4 runs both vision and audio</li>
+              <li>Four servos: head pan, head tilt, shoulder and wrist</li>
+              <li>A separate 6 V supply powers the servos</li>
+              <li>Printed parts built around an off-the-shelf pan-tilt bracket</li>
+            </ul>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/stitch/stitch.2.jpeg" alt="The animatronic on a kitchen counter during testing, with tools and cables around it." loading="lazy">
+              <figcaption>Testing on the counter.</figcaption>
+            </figure>
+          </div>
+          <p>I built the Python code with an AI assistant. I defined the behaviors, tested on hardware and tuned it.</p>
+        </div>
+
+        <!-- ===== 6. How It Works ===== -->
+        <div id="how" class="pj-section">
+          <ol class="pj-steps pj-col">
+            <li style="margin-bottom:0">
+              <h2 style="font-size:26px;font-weight:700;margin:0 0 16px">How It Works</h2>
+              <h3>What's inside</h3>
+              <p>The camera and microphone feed the Pi. The Pi drives the servos through a servo driver and talks through an amplifier and speaker.</p>
+            </li>
+          </ol>
+          <div class="pj-col">
+            <figure class="pj-diagram">
+              <svg class="pj-svg" viewBox="0 0 480 300" role="img" aria-labelledby="sys-t sys-d">
+                <title id="sys-t">System diagram</title>
+                <desc id="sys-d">Camera and microphone connect to the Raspberry Pi 4. The Pi connects to a PCA9685 servo driver, which drives four servos, and to an amplifier, which drives a speaker. A separate 6 volt supply powers the servo driver. The supply and the Pi share a ground.</desc>
+                <defs><marker id="ah-sys" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ececec"/></marker></defs>
+                <g font-size="19" text-anchor="middle">
+                  <rect class="dg-shape" x="10" y="40" width="120" height="44" rx="6"/><text x="70" y="68">Camera</text>
+                  <rect class="dg-shape" x="10" y="120" width="120" height="44" rx="6"/><text x="70" y="148">Microphone</text>
+                  <rect class="dg-shape" x="170" y="64" width="130" height="80" rx="6" style="fill:rgba(236,236,236,0.15)"/><text x="235" y="98">Raspberry</text><text x="235" y="122">Pi 4</text>
+                  <rect class="dg-shape" x="340" y="6" width="130" height="44" rx="6"/><text x="405" y="34">6 V supply</text>
+                  <rect class="dg-shape" x="340" y="84" width="130" height="60" rx="6"/><text x="405" y="110">PCA9685</text><text x="405" y="132">servo driver</text>
+                  <rect class="dg-shape" x="340" y="200" width="130" height="44" rx="6"/><text x="405" y="228">4 servos</text>
+                  <rect class="dg-shape" x="170" y="200" width="130" height="44" rx="6"/><text x="235" y="228">Amplifier</text>
+                  <rect class="dg-shape" x="170" y="252" width="130" height="44" rx="6"/><text x="235" y="280">Speaker</text>
+                </g>
+                <g stroke="#ececec" stroke-width="2">
+                  <line x1="130" y1="62" x2="166" y2="86" marker-end="url(#ah-sys)"/>
+                  <line x1="130" y1="142" x2="166" y2="122" marker-end="url(#ah-sys)"/>
+                  <line x1="300" y1="104" x2="336" y2="104" marker-end="url(#ah-sys)"/>
+                  <line x1="405" y1="50" x2="405" y2="80" marker-end="url(#ah-sys)"/>
+                  <line x1="405" y1="144" x2="405" y2="196" marker-end="url(#ah-sys)"/>
+                  <line x1="235" y1="144" x2="235" y2="196" marker-end="url(#ah-sys)"/>
+                  <line x1="235" y1="244" x2="235" y2="250"/>
+                </g>
+                <path d="M300 130 H320 V172 H340" fill="none" stroke="#7ddc9a" stroke-width="2" stroke-dasharray="5 4"/>
+                <text class="t-good" x="10" y="200" font-size="19" dy="-6">Shared ground</text>
+                <line x1="150" y1="188" x2="316" y2="172" stroke="#7ddc9a" stroke-width="1.2"/>
+              </svg>
+              <figcaption class="pj-caption" style="text-align:center">The servos have their own 6 V supply; the dashed green line is the shared ground.</figcaption>
+            </figure>
+          </div>
+
+          <ol class="pj-steps pj-col" style="counter-reset: pj-step 1">
+            <li style="margin-bottom:0">
+              <h3>Follow a face</h3>
+              <p>The camera finds a face and measures how far it is from the center. The head moves part of the way, then checks again.</p>
+            </li>
+          </ol>
+          <figure class="pj-anim pj-wide" data-anim="stitch-track">
+            <svg class="pj-svg" viewBox="0 0 480 300" role="img" aria-labelledby="trk-t trk-d">
+              <title id="trk-t">Face tracking</title>
+              <desc id="trk-d">Left: the camera's view, with a crosshair at the center and a dashed deadzone box. The face dot moves to one side and an arrow shows the error. Right: a top view of the head turning to follow the face. Each step, the head turns part of the way and the error arrow shrinks until it is inside the deadzone.</desc>
+              <defs><marker id="ah-err" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ffc857"/></marker></defs>
+              <text x="120" y="40" font-size="19" text-anchor="middle">Camera view</text>
+              <rect class="dg-shape" x="20" y="60" width="200" height="150" rx="4" style="fill:rgba(236,236,236,0.04)"/>
+              <rect x="102" y="117" width="36" height="36" fill="none" stroke="#ececec" stroke-dasharray="3 3" opacity="0.6"/>
+              <line x1="120" y1="105" x2="120" y2="165" stroke="#ececec" stroke-width="1.5"/>
+              <line x1="90" y1="135" x2="150" y2="135" stroke="#ececec" stroke-width="1.5"/>
+              <line data-part="err" x1="120" y1="135" x2="160" y2="135" stroke="#ffc857" stroke-width="3" marker-end="url(#ah-err)"/>
+              <text data-part="err-label" class="t-friction" x="150" y="190" font-size="19" text-anchor="middle">error</text>
+              <circle data-part="face" cx="200" cy="135" r="10" fill="#7ddc9a"/>
+              <text x="120" y="240" font-size="19" text-anchor="middle">dashed box: deadzone</text>
+              <text x="360" y="40" font-size="19" text-anchor="middle">Head, top view</text>
+              <circle cx="360" cy="170" r="110" fill="none" stroke="#ececec" stroke-dasharray="2 6" opacity="0.4"/>
+              <circle data-part="world-face" cx="360" cy="60" r="10" fill="#7ddc9a"/>
+              <g data-part="head">
+                <circle class="dg-shape" cx="360" cy="170" r="34"/>
+                <line x1="360" y1="170" x2="360" y2="118" stroke="#ececec" stroke-width="3"/>
+                <circle cx="360" cy="118" r="4" fill="#ececec"/>
+              </g>
+              <text x="360" y="232" font-size="19" text-anchor="middle" dy="30">line: where it looks</text>
+            </svg>
+            <div class="pj-anim-bar">
+              <figcaption class="pj-caption">Simplified diagram. Green dot: the face. The head's turn is exaggerated so it is visible.</figcaption>
+              <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+            </div>
+          </figure>
+
+          <ol class="pj-steps pj-col" style="counter-reset: pj-step 2">
+            <li style="margin-bottom:0">
+              <h3>Turn and nod</h3>
+              <p>A pan servo turns the head side to side; a tilt servo above it nods. I used an off-the-shelf pan-tilt bracket and designed the printed parts around it.</p>
+            </li>
+          </ol>
+          <figure class="pj-anim pj-wide" data-anim="stitch-neck">
+            <svg class="pj-svg" viewBox="0 0 480 380" role="img" aria-labelledby="nk-t nk-d">
+              <title id="nk-t">Neck: pan then tilt</title>
+              <desc id="nk-d">Side view of the neck stack, bottom to top: body, pan servo, bracket, tilt servo, U-bracket and head. First the pan servo turns the head side to side about a vertical axis, then the tilt servo nods it about a horizontal axis. Both servos are MG996Rs in an aluminum pan-tilt bracket kit.</desc>
+              <defs><marker id="ah-nk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ececec"/></marker></defs>
+              <text data-part="state" class="t-good" x="10" y="26" font-size="19">Pan: turns side to side</text>
+              <rect class="dg-shape" x="130" y="300" width="140" height="70" rx="6"/>
+              <rect class="dg-shape" x="165" y="255" width="70" height="45" rx="3" style="fill:rgba(236,236,236,0.2)"/>
+              <ellipse cx="200" cy="246" rx="40" ry="9" fill="none" stroke="#ececec" stroke-width="2"/>
+              <circle data-part="pan-mark" cx="200" cy="255" r="5" fill="#7ddc9a"/>
+              <rect class="dg-shape" x="175" y="218" width="50" height="20" rx="2"/>
+              <rect class="dg-shape" x="165" y="176" width="70" height="40" rx="3" style="fill:rgba(236,236,236,0.2)"/>
+              <circle cx="200" cy="195" r="5" fill="#ececec"/>
+              <g data-part="tilt">
+                <path class="dg-shape" d="M165 140 V195 H235 V140" style="fill:none"/>
+                <circle class="dg-shape" cx="200" cy="95" r="55"/>
+                <line data-part="facing" x1="250" y1="95" x2="296" y2="95" stroke="#ececec" stroke-width="2.5" marker-end="url(#ah-nk)"/>
+              </g>
+              <g font-size="19">
+                <text x="318" y="70">Head</text>
+                <text x="318" y="148">U-bracket</text><line x1="314" y1="142" x2="238" y2="150" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="200">Tilt servo</text><line x1="314" y1="194" x2="238" y2="194" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="236">Bracket</text><line x1="314" y1="230" x2="228" y2="228" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="282">Pan servo</text><line x1="314" y1="276" x2="238" y2="276" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="342">Body</text><line x1="314" y1="336" x2="272" y2="336" stroke="#ececec" stroke-width="1"/>
+              </g>
+            </svg>
+            <div class="pj-anim-bar">
+              <figcaption class="pj-caption">Simplified diagram, side view. Both servos are MG996Rs in an aluminum pan-tilt bracket kit.</figcaption>
+              <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+            </div>
+          </figure>
+
+          <ol class="pj-steps pj-col" style="counter-reset: pj-step 3">
+            <li style="margin-bottom:0">
+              <h3>Wave back</h3>
+              <p>One arm waves. The shoulder servo sits in the body; a small wrist servo sits inside the arm.</p>
+            </li>
+          </ol>
+          <figure class="pj-anim pj-wide" data-anim="stitch-arm">
+            <svg class="pj-svg" viewBox="0 0 480 340" role="img" aria-labelledby="arm-t arm-d">
+              <title id="arm-t">Waving arm</title>
+              <desc id="arm-d">Front view of the body and one arm. The shoulder servo in the body raises the arm 50 degrees, the wrist servo inside the arm swings the hand back and forth, then the arm lowers.</desc>
+              <rect class="dg-shape" x="110" y="120" width="178" height="200" rx="10"/>
+              <text x="200" y="250" font-size="19" text-anchor="middle">Body</text>
+              <rect class="dg-shape" x="262" y="132" width="36" height="36" rx="3" style="fill:rgba(236,236,236,0.3)"/>
+              <g data-part="arm">
+                <rect class="dg-shape" x="288" y="146" width="24" height="120" rx="10"/>
+                <rect class="dg-shape" x="292" y="226" width="16" height="28" rx="2" style="fill:rgba(236,236,236,0.4)"/>
+                <g data-part="hand">
+                  <rect class="dg-shape" x="290" y="262" width="20" height="40" rx="8"/>
+                </g>
+              </g>
+              <circle cx="300" cy="150" r="5" fill="#ececec"/>
+              <g font-size="19">
+                <text x="110" y="100">Shoulder servo (MG996R)</text><line x1="230" y1="106" x2="276" y2="134" stroke="#ececec" stroke-width="1"/>
+                <text x="470" y="332" text-anchor="end">Wrist servo (SG90)</text><line x1="380" y1="314" x2="312" y2="246" stroke="#ececec" stroke-width="1"/>
+              </g>
+            </svg>
+            <div class="pj-anim-bar">
+              <figcaption class="pj-caption">Simplified diagram, front view of one arm.</figcaption>
+              <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+            </div>
+          </figure>
+        </div>
+
+        <!-- ===== 7. Design Decisions ===== -->
+        <div id="decisions" class="pj-col pj-section">
+          <h2>Design Decisions</h2>
+
+          <div class="pj-decision">
+            <h3>Which brain?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Downside</th></tr></thead>
+                <tbody>
+                  <tr><td>Arduino + Pixy2 camera</td><td>Simple, instant start</td><td>Vision only; no speech processing</td></tr>
+                  <tr class="pj-chosen"><td>Raspberry Pi 4 <span class="pj-tag">Chosen</span></td><td>One board runs vision and audio</td><td>More setup; sensitive to power dips</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-why"><b>Why:</b> one board could handle both seeing and hearing.</p>
+          </div>
+
+          <div class="pj-decision">
+            <h3>Which servo goes where?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col"><span class="visually-hidden">Property</span></th><th scope="col">MG996R</th><th scope="col">SG90</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Used for</th><td>Neck and shoulder</td><td>Wrist</td></tr>
+                  <tr><th scope="row">Gears</th><td>Metal</td><td>Plastic</td></tr>
+                  <tr><th scope="row">Stall torque</th><td>about 11 kg·cm at 6 V</td><td>about 1.6 kg·cm at 6 V</td></tr>
+                  <tr><th scope="row">Weight</th><td>about 55 g</td><td>about 9 g</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-why"><b>Why:</b> heavy joints get strong servos. A light wrist servo also reduces the load on the shoulder.</p>
+          </div>
+
+          <div class="pj-decision">
+            <h3>How to power the servos?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Downside</th></tr></thead>
+                <tbody>
+                  <tr><td>Share the original supply</td><td>Less wiring</td><td>The MG996Rs would not run properly</td></tr>
+                  <tr class="pj-chosen"><td>Separate 6 V, 3 A supply <span class="pj-tag">Chosen</span></td><td>Servos work; Pi is protected</td><td>Extra supply and shared ground needed</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><span class="pj-label-est">Estimate</span><br>Three MG996Rs at 2.5 A stall each is 7.5 A.</p>
+            <p>They rarely all stall at once, so 3 A worked. Next time I'd size up for margin.</p>
+          </div>
+        </div>
+
+        <!-- ===== 8. The Engineering ===== -->
+        <div id="engineering" class="pj-col pj-section">
+          <h2>The Engineering</h2>
+          <h3>Why centering the head matters</h3>
+          <p>The head is centered over the neck, so at rest the servos barely have to hold it up. Torque only builds as it nods.</p>
+
+          <div class="pj-row3">
+            <figure class="pj-diagram" style="margin:0;padding:12px">
+              <svg class="pj-svg" viewBox="0 0 220 250" role="img" aria-labelledby="c1-t c1-d">
+                <title id="c1-t">Level and centered</title>
+                <desc id="c1-d">The head's weight acts straight down through the tilt pivot, so the torque is about zero.</desc>
+                <defs><marker id="ah-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker></defs>
+                <line x1="110" y1="200" x2="110" y2="110" stroke="#ececec" stroke-width="3"/>
+                <circle class="dg-shape" cx="110" cy="100" r="40"/>
+                <line class="dg-load" x1="110" y1="100" x2="110" y2="236" stroke-width="3" marker-end="url(#ah-c)" opacity="0.9"/>
+                <circle cx="110" cy="200" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+                <text class="t-load" x="122" y="232" font-size="19">W</text>
+                <text x="110" y="34" font-size="19" text-anchor="middle">τ ≈ 0</text>
+              </svg>
+              <figcaption class="pj-caption" style="text-align:center">1. Level and centered: weight passes through the pivot.</figcaption>
+            </figure>
+            <figure class="pj-diagram" style="margin:0;padding:12px">
+              <svg class="pj-svg" viewBox="0 0 220 250" role="img" aria-labelledby="c2-t c2-d">
+                <title id="c2-t">Nodding by angle theta</title>
+                <desc id="c2-d">The head's center sits a height h above the pivot, so nodding by theta swings it out sideways. The lever arm is h sine theta.</desc>
+                <line x1="110" y1="200" x2="155" y2="122" stroke="#ececec" stroke-width="3"/>
+                <circle class="dg-shape" cx="160" cy="113" r="40"/>
+                <line class="dg-load" x1="160" y1="113" x2="160" y2="200" stroke-width="3" marker-end="url(#ah-c)"/>
+                <circle cx="110" cy="200" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+                <line x1="110" y1="228" x2="160" y2="228" stroke="#ececec" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <text class="t-load" x="170" y="196" font-size="19">W</text>
+                <text x="10" y="246" font-size="19">h sin θ</text>
+                <text x="110" y="34" font-size="19" text-anchor="middle">τ = mgh sin θ</text>
+              </svg>
+              <figcaption class="pj-caption" style="text-align:center">2. Nodding by θ: the center swings out sideways.</figcaption>
+            </figure>
+            <figure class="pj-diagram" style="margin:0;padding:12px">
+              <svg class="pj-svg" viewBox="0 0 220 250" role="img" aria-labelledby="c3-t c3-d">
+                <title id="c3-t">Mounted off-center</title>
+                <desc id="c3-d">The head is mounted a distance x in front of the pivot, so the servo fights a torque of m g x even when level.</desc>
+                <path d="M110 200 V150 H150 V140" fill="none" stroke="#ececec" stroke-width="3"/>
+                <circle class="dg-shape" cx="150" cy="100" r="40"/>
+                <line class="dg-load" x1="150" y1="100" x2="150" y2="200" stroke-width="3" marker-end="url(#ah-c)"/>
+                <circle cx="110" cy="200" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+                <line x1="110" y1="228" x2="150" y2="228" stroke="#ececec" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <text class="t-load" x="160" y="196" font-size="19">W</text>
+                <text x="130" y="248" font-size="19" text-anchor="middle">x</text>
+                <text x="110" y="34" font-size="19" text-anchor="middle">τ = mgx</text>
+              </svg>
+              <figcaption class="pj-caption" style="text-align:center">3. Off-center by x: torque even when level.</figcaption>
+            </figure>
+          </div>
+          <p class="pj-caption">Blue circle: the tilt pivot. Red arrow: the head's weight.</p>
+
+          <figure class="pj-diagram" data-interactive="stitch-torque">
+            <span class="pj-label-est">Example: head mass 500 g, h = 60 mm</span>
+            <svg class="pj-svg" viewBox="0 0 480 300" role="img" aria-labelledby="tq-t tq-d">
+              <title id="tq-t">Head torque</title>
+              <desc id="tq-d">Side view with the tilt pivot. Sliders change the nod angle and how far the head's center sits in front of the pivot. The weight arrow, the lever arm and the torque bar update; the bar compares the torque with the 11 kilogram-centimeter stall limit.</desc>
+              <defs><marker id="ah-tq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker></defs>
+              <line x1="150" y1="40" x2="150" y2="280" stroke="#ececec" stroke-dasharray="3 5" opacity="0.5"/>
+              <line data-part="t-stem" x1="150" y1="210" x2="150" y2="114" stroke="#ececec" stroke-width="3"/>
+              <circle data-part="t-head" class="dg-shape" cx="150" cy="114" r="40"/>
+              <circle data-part="t-cg" cx="150" cy="114" r="4" fill="#ff7a7a"/>
+              <line data-part="t-w" class="dg-load" x1="150" y1="114" x2="150" y2="184" stroke-width="3" marker-end="url(#ah-tq)"/>
+              <text data-part="t-wl" class="t-load" x="160" y="176" font-size="19">W</text>
+              <rect x="128" y="210" width="44" height="40" rx="4" class="dg-shape" style="fill:rgba(236,236,236,0.2)"/>
+              <circle cx="150" cy="210" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+              <line data-part="t-lever" x1="150" y1="270" x2="150" y2="270" stroke="#ffc857" stroke-width="3"/>
+              <text class="t-friction" x="20" y="292" font-size="19">lever arm (yellow)</text>
+              <text x="300" y="30" font-size="19">Torque vs. stall</text>
+              <rect x="300" y="44" width="160" height="22" fill="none" stroke="#ececec" stroke-width="1.5"/>
+              <rect data-part="t-bar" x="300" y="44" width="0" height="22" fill="#ff7a7a"/>
+              <text data-part="t-num" x="300" y="94" font-size="19">0.0 kg·cm</text>
+              <text class="t-muted" x="460" y="94" font-size="19" text-anchor="end">11</text>
+            </svg>
+            <div class="pj-controls">
+              <label>Nod angle <input type="range" data-in="theta" min="0" max="50" step="1" value="0"></label>
+              <label>Off-center <input type="range" data-in="x" min="0" max="60" step="1" value="0"></label>
+            </div>
+            <p class="pj-readout" aria-live="polite" data-out="torque"></p>
+            <figcaption class="pj-caption">Torque (kg·cm) = 0.5 × (6 sin θ + x cos θ), with x in cm. I did not weigh the head. 500 g and 60 mm are examples.</figcaption>
+          </figure>
+          <p class="pj-takeaway"><i class="bi bi-arrow-right-circle" aria-hidden="true"></i>Centering also helps the pan servo, because the head's mass stays close to the axis it spins around.</p>
+
+          <details class="pj-math">
+            <summary>See the math: small, smoothed steps keep the head from buzzing</summary>
+            <div class="pj-math-body">
+              <ol class="pj-flow" aria-label="Tracking loop">
+                <li>Camera sees face</li><li>Measure error from center</li><li>Move part of the way</li><li>Repeat</li>
+              </ol>
+              <div class="pj-table-wrap">
+                <table class="pj-table">
+                  <thead><tr><th scope="col">Setting</th><th scope="col">Value</th><th scope="col">What it fixes</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">Deadzone</th><td>20 px</td><td>Ignores tiny errors, stops buzzing</td></tr>
+                    <tr><th scope="row">Gain</th><td>0.06° per px</td><td>How hard it corrects</td></tr>
+                    <tr><th scope="row">Position smoothing</th><td>0.4</td><td>Filters jumpy face readings</td></tr>
+                    <tr><th scope="row">Angle smoothing</th><td>0.35</td><td>Smooth servo motion</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <figure class="pj-anim" data-anim="stitch-gain">
+                <span class="pj-label-est">Simplified simulation</span>
+                <svg class="pj-svg" viewBox="0 0 480 240" role="img" aria-labelledby="gn-t gn-d">
+                  <title id="gn-t">Gain demo</title>
+                  <desc id="gn-d">Top: the face dot jumps from side to side and the crosshair, which is where the head points, follows it. Below: a trace of the head position over time. Low gain lags behind; high gain overshoots.</desc>
+                  <line class="dg-ground" x1="100" y1="44" x2="380" y2="44"/>
+                  <circle data-part="g-face" cx="120" cy="44" r="10" fill="#7ddc9a"/>
+                  <g data-part="g-cross">
+                    <circle cx="0" cy="44" r="14" fill="none" stroke="#ececec" stroke-width="2"/>
+                    <line x1="-20" y1="44" x2="20" y2="44" stroke="#ececec" stroke-width="2"/>
+                    <line x1="0" y1="24" x2="0" y2="64" stroke="#ececec" stroke-width="2"/>
+                  </g>
+                  <text x="20" y="50" font-size="19">face</text>
+                  <line x1="30" y1="96" x2="450" y2="96" stroke="#7ddc9a" stroke-dasharray="4 4" opacity="0.6"/>
+                  <line x1="30" y1="204" x2="450" y2="204" stroke="#7ddc9a" stroke-dasharray="4 4" opacity="0.6"/>
+                  <polyline data-part="g-trace" fill="none" stroke="#ececec" stroke-width="2.5" points=""/>
+                  <text x="450" y="232" font-size="19" text-anchor="end">time</text>
+                  <text x="30" y="232" font-size="19">head position</text>
+                </svg>
+                <div class="pj-controls">
+                  <label>Gain <input type="range" min="0.02" max="0.2" step="0.01" value="0.06" aria-label="Gain in degrees per pixel"></label>
+                </div>
+                <p class="pj-readout" aria-live="polite" data-out="gain"></p>
+                <div class="pj-anim-bar">
+                  <figcaption class="pj-caption">Simplified simulation. Green dashed lines: the two face positions.</figcaption>
+                  <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+                </div>
+              </figure>
+            </div>
+          </details>
+        </div>
+
+        <!-- ===== 9. Prototypes and Iterations ===== -->
+        <div id="iterations" class="pj-col pj-section">
+          <h2>Prototypes and Iterations</h2>
+          <h3>It melted in the mail</h3>
+          <div class="pj-split">
+            <p>I shipped it from Duke to Colorado during a heat wave. PLA parts warped and the electronics stopped working.</p>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/stitch/stitch.3.jpeg" alt="The back of the head opened up, showing wiring, a servo and orange printed parts inside." loading="lazy">
+              <figcaption>Inside the head: wiring and printed parts.</figcaption>
+            </figure>
+          </div>
+          <figure class="pj-diagram">
+            <svg class="pj-svg" viewBox="0 0 480 190" role="img" aria-labelledby="tmp-t tmp-d">
+              <title id="tmp-t">Softening temperatures</title>
+              <desc id="tmp-d">A temperature scale from 20 to 100 degrees Celsius. PLA softens around 55 to 60 degrees, PETG around 80 and ASA around 100.</desc>
+              <line class="dg-ground" x1="40" y1="140" x2="440" y2="140"/>
+              <rect x="215" y="74" width="25" height="66" fill="rgba(255,122,122,0.6)"/>
+              <line x1="340" y1="74" x2="340" y2="140" stroke="#ffc857" stroke-width="4"/>
+              <line x1="440" y1="74" x2="440" y2="140" stroke="#7ddc9a" stroke-width="4"/>
+              <g font-size="19" text-anchor="middle">
+                <text class="t-load" x="228" y="36">PLA</text><text class="t-load" x="228" y="60">55–60 °C</text>
+                <text class="t-friction" x="340" y="36">PETG</text><text class="t-friction" x="340" y="60">80 °C</text>
+                <text class="t-good" x="470" y="36" text-anchor="end">ASA</text><text class="t-good" x="470" y="60" text-anchor="end">100 °C</text>
+                <text x="40" y="168">20</text><text x="140" y="168">40</text><text x="240" y="168">60</text><text x="340" y="168">80</text><text x="440" y="168">100 °C</text>
+              </g>
+            </svg>
+            <figcaption class="pj-caption" style="text-align:center">Approximate softening temperatures.</figcaption>
+          </figure>
+          <ol class="pj-flow" aria-label="Repair steps">
+            <li>Tested each component alone</li><li>Traced it to the camera module</li><li>Replaced it</li><li>Rebuilt warped parts with hot water, clay, foil and hot glue</li>
+          </ol>
+        </div>
+
+        <!-- ===== 10. Takeaways ===== -->
+        <div id="takeaways" class="pj-col pj-section">
+          <h2>Takeaways</h2>
+          <div class="pj-summary">
+            <i class="bi bi-check2-square" aria-hidden="true"></i>
+            <p>Design for everything the part goes through, including shipping.</p>
+          </div>
+          <div class="pj-change">
+            <h3>What I'd change</h3>
+            <ul>
+              <li>Print the parts in PETG or ASA.</li>
+              <li>Use a larger servo supply.</li>
+              <li>Plan the print splits in CAD from the start.</li>
+              <li>Ship it in a foam insert.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== 11. More photos ===== -->
+        <div id="photos" class="pj-col pj-section">
+          <h2>More Photos</h2>
+          <div class="pj-grid">
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/stitch/stitch.1.jpeg" class="glightbox" data-gallery="stitch" data-title="The finished animatronic.">
+                <img src="assets/img/portfolio/stitch/stitch.1.jpeg" alt="The finished animatronic sitting on a counter." loading="lazy">
+              </a>
+              <figcaption>The finished animatronic.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/stitch/stitch.2.jpeg" class="glightbox" data-gallery="stitch" data-title="Testing on the counter.">
+                <img src="assets/img/portfolio/stitch/stitch.2.jpeg" alt="The animatronic on a counter with tools and cables." loading="lazy">
+              </a>
+              <figcaption>Testing on the counter.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/stitch/stitch.3.jpeg" class="glightbox" data-gallery="stitch" data-title="Inside the head.">
+                <img src="assets/img/portfolio/stitch/stitch.3.jpeg" alt="The opened head showing wiring and printed parts." loading="lazy">
+              </a>
+              <figcaption>Inside the head.</figcaption>
+            </figure>
+          </div>
         </div>
 
       </div>
-
-    </section><!-- /Portfolio Details Section -->
+    </section>
 
   </main>
 
@@ -210,7 +591,6 @@
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you've purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
         Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
     </div>
@@ -237,6 +617,9 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <!-- Project page components -->
+  <script src="assets/js/project.js"></script>
+  <script src="assets/js/anim-stitch.js"></script>
 
 </body>
 
