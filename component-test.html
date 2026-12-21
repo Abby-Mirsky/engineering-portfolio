@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Component Test</title>
+  <meta name="description" content="Temporary page for approving the shared project page components.">
+  <meta name="robots" content="noindex">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Project page components -->
+  <link href="assets/css/project.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+  <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="header-container d-flex flex-column align-items-start">
+      <nav id="navmenu" class="navmenu">
+        <ul>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Work Experience</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="index.html#extracurriculars"><i class="bi bi-envelope navicon"></i> Extracurriculars</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+    </ul>
+      </nav>
+
+      <div class="social-links text-center">
+        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title dark-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">Portfolio Details</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Component Test</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <section class="section pj-page">
+      <div class="container">
+
+        <!-- Temporary notice: this page is deleted in step 8 -->
+        <div class="pj-col" style="margin-top:24px">
+          <p class="pj-caption" style="border:1px dashed var(--pj-line);border-radius:8px;padding:10px 14px;margin:0">
+            <i class="bi bi-cone-striped"></i> Temporary test page for approving the shared components. Sample content comes from the Bendy Bugz section of the plan.
+          </p>
+        </div>
+
+        <!-- ===== 1. Banner, title, summary ===== -->
+        <div class="pj-wide pj-banner">
+          <img src="assets/img/portfolio/bendy/assembled.jpg" alt="The assembled Bendy Bugz toy: red head, green body with spotted wings, and orange thorax on red wheels.">
+        </div>
+        <div class="pj-col">
+          <h1 class="pj-title">Bendy Bugz Toy</h1>
+          <div class="pj-summary">
+            <i class="bi bi-lightbulb" aria-hidden="true"></i>
+            <p>A modular, snap-together rolling bug toy, designed in SolidWorks for injection molding and prototyped with 3D printing.</p>
+          </div>
+
+          <!-- ===== 2. Snapshot bar ===== -->
+          <ul class="pj-snapshot" aria-label="Project snapshot">
+            <li><span class="pj-k">Role</span><span class="pj-v">CAD and design of all six parts</span></li>
+            <li><span class="pj-k">Team</span><span class="pj-v">EGR 121, three-person team</span></li>
+            <li><span class="pj-k">Date</span><span class="pj-v">Spring 2025</span></li>
+            <li><span class="pj-k">Tools</span><span class="pj-v">SolidWorks, 3D printing</span></li>
+            <li><span class="pj-k">Result</span><span class="pj-v">Working prototype shown at the Duke Toy Fair</span></li>
+          </ul>
+        </div>
+
+        <!-- ===== Section menu (sticky) ===== -->
+        <nav class="pj-menu" aria-label="On this page">
+          <ul>
+            <li><a href="#problem">Problem</a></li>
+            <li><a href="#criteria">Criteria</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#decisions">Decisions</a></li>
+            <li><a href="#engineering">Engineering</a></li>
+            <li><a href="#iterations">Iterations</a></li>
+            <li><a href="#takeaways">Takeaways</a></li>
+            <li><a href="#photos">Photos</a></li>
+          </ul>
+        </nav>
+
+        <!-- ===== 3. The Problem ===== -->
+        <div id="problem" class="pj-col pj-section">
+          <h2>The Problem</h2>
+          <div class="pj-split">
+            <p>Our EGR 121 team set out to design a rolling toy for young children. It had to be fun, safe for ages 3 and up, and possible to injection mold at low cost.</p>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/bendy/cad-assembly.jpg" alt="SolidWorks render of the full bug assembly: round head, segmented body with two oval wings, domed thorax and wheels.">
+              <figcaption>The full assembly in SolidWorks.</figcaption>
+            </figure>
+          </div>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <tbody>
+                <tr><th scope="row">Course</th><td>EGR 121, three-person team</td></tr>
+                <tr><th scope="row">Goal</th><td>A modular rolling bug that snaps together</td></tr>
+                <tr><th scope="row">Process</th><td>Designed for injection molding, prototyped with 3D printing</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== 4. Key Design Criteria ===== -->
+        <div id="criteria" class="pj-col pj-section">
+          <h2>Key Design Criteria</h2>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <thead><tr><th scope="col">Requirement</th><th scope="col">How the design meets it</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Fun and customizable</th><td>Swappable heads, wings and body segments</td></tr>
+                <tr><th scope="row">Safe for ages 3+</th><td>No small add-on antennae; parts checked with a small-parts test cylinder</td></tr>
+                <tr><th scope="row">Injection moldable</th><td>Parts reworked after the first versions could not be molded</td></tr>
+                <tr><th scope="row">Low cost</th><td>One-piece wheelset; few assembly steps</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== 5. The Solution ===== -->
+        <div id="solution" class="pj-col pj-section">
+          <h2>The Solution</h2>
+          <div class="pj-split pj-split--reverse">
+            <ul>
+              <li>Swappable heads, wings and body segments</li>
+              <li>One-piece wheelset held by a snap-on cap</li>
+              <li>Painted antennae, so nothing can break off</li>
+              <li>Printed in PLA, a plant-based plastic</li>
+            </ul>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/bendy/full-side.jpg" alt="The printed bug from above: orange thorax, green body with spotted wings, and red head linked in a line.">
+              <figcaption>The printed prototype, fully assembled.</figcaption>
+            </figure>
+          </div>
+          <div class="pj-row3">
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/bendy/body-wings-apart.jpg" alt="Green body segment on red wheels beside the separate red wing clip with two spotted wings.">
+              <figcaption>Wings unclipped from the body.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/bendy/head.jpg" alt="Red printed head with a painted antenna line and a peg for attaching to the body.">
+              <figcaption>Head with painted antennae.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/bendy/thorax.jpg" alt="Orange domed thorax with a loop at the front and a wheel underneath.">
+              <figcaption>Thorax with its hook loop.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- ===== 6. How It Works (sample animation) ===== -->
+        <div id="how" class="pj-section">
+          <div class="pj-col">
+            <h2>How It Works</h2>
+          </div>
+          <ol class="pj-steps pj-col">
+            <li>
+              <h3>Roll and wriggle</h3>
+              <p>Hook-and-loop joints link the segments, so the bug bends as it rolls.</p>
+            </li>
+          </ol>
+
+          <figure class="pj-anim pj-wide" data-anim="bendy-roll">
+            <svg class="pj-svg" viewBox="0 0 560 230" role="img" aria-labelledby="roll-title roll-desc">
+              <title id="roll-title">Bendy Bugz rolling</title>
+              <desc id="roll-desc">Side view of the bug rolling to the right. The wheels turn, and the head, body and thorax each tilt a few degrees, one after another, at the joints that link them.</desc>
+              <line class="dg-ground" x1="0" y1="200" x2="560" y2="200"/>
+              <g data-part="bug">
+                <!-- Thorax (rear) -->
+                <g data-part="thorax">
+                  <path class="dg-shape" d="M18 180 V128 C18 92 50 78 82 78 C116 78 140 100 140 132 V180 Z"/>
+                  <circle class="dg-shape" cx="150" cy="160" r="8"/>
+                  <g data-wheel data-cx="110">
+                    <circle class="dg-shape" cx="110" cy="186" r="14" style="fill:#2c2c2c"/>
+                    <line class="dg-outline" x1="110" y1="174" x2="110" y2="198" stroke-width="2"/>
+                  </g>
+                </g>
+                <!-- Body (middle) with head linked at the front -->
+                <g data-part="body">
+                  <rect class="dg-shape" x="146" y="156" width="14" height="8" rx="2"/>
+                  <path class="dg-shape" d="M160 180 V122 Q160 108 174 108 H266 Q280 108 280 122 V180 Z"/>
+                  <rect class="dg-shape" x="212" y="106" width="16" height="74" rx="2"/>
+                  <ellipse class="dg-shape" cx="220" cy="99" rx="46" ry="8"/>
+                  <g data-wheel data-cx="182">
+                    <circle class="dg-shape" cx="182" cy="186" r="14" style="fill:#2c2c2c"/>
+                    <line class="dg-outline" x1="182" y1="174" x2="182" y2="198" stroke-width="2"/>
+                  </g>
+                  <g data-wheel data-cx="258">
+                    <circle class="dg-shape" cx="258" cy="186" r="14" style="fill:#2c2c2c"/>
+                    <line class="dg-outline" x1="258" y1="174" x2="258" y2="198" stroke-width="2"/>
+                  </g>
+                  <g data-part="head">
+                    <rect class="dg-shape" x="280" y="139" width="20" height="12" rx="2"/>
+                    <circle class="dg-shape" cx="322" cy="138" r="30"/>
+                    <circle cx="336" cy="130" r="3.5" fill="#ececec"/>
+                  </g>
+                </g>
+                <!-- Labels travel with the bug but do not wobble -->
+                <text class="fs-phone" x="80" y="62" font-size="19" text-anchor="middle">Thorax</text>
+                <text class="fs-phone" x="220" y="80" font-size="19" text-anchor="middle">Body</text>
+                <text class="fs-phone" x="322" y="96" font-size="19" text-anchor="middle">Head</text>
+              </g>
+            </svg>
+            <div class="pj-anim-bar">
+              <figcaption class="pj-caption">Simplified diagram: each segment pivots a moment after the one ahead of it.</figcaption>
+              <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+            </div>
+          </figure>
+        </div>
+
+        <!-- ===== 7. Design Decisions ===== -->
+        <div id="decisions" class="pj-col pj-section">
+          <h2>Design Decisions</h2>
+
+          <div class="pj-decision">
+            <h3>How should the wheels attach?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Downside</th></tr></thead>
+                <tbody>
+                  <tr><td>Separate wheels and axle</td><td>Each part is simple</td><td>More parts and an extra joining step</td></tr>
+                  <tr class="pj-chosen"><td>One-piece wheelset held by a snap-on cap <span class="pj-tag">Chosen</span></td><td>No glue; fewer parts</td><td>Thin axle is the weak point</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-why"><b>Why:</b> it removes a joining step and still lets the wheels spin.</p>
+          </div>
+
+          <div class="pj-decision">
+            <h3>Printed or painted antennae?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Downside</th></tr></thead>
+                <tbody>
+                  <tr><td>3D antennae</td><td>More bug-like</td><td>Could break off and become a choking hazard</td></tr>
+                  <tr class="pj-chosen"><td>Painted antennae <span class="pj-tag">Chosen</span></td><td>Nothing to break off</td><td>Less dimensional</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-why"><b>Why:</b> safety mattered more than shape detail.</p>
+          </div>
+        </div>
+
+        <!-- ===== 8. The Engineering (main analysis, always visible) ===== -->
+        <div id="engineering" class="pj-col pj-section">
+          <h2>The Engineering</h2>
+          <h3>Looking back: why the axle kept snapping</h3>
+          <p>Early axles broke while removing print supports. I tried different print orientations and made the axle thicker, ending at 4 mm.</p>
+
+          <figure class="pj-diagram">
+            <svg class="pj-svg" viewBox="0 0 480 370" role="img" aria-labelledby="fbd-title fbd-desc">
+              <title id="fbd-title">Free body diagram of the wheel axle</title>
+              <desc id="fbd-desc">A horizontal axle 56 millimeters long with a wheel at each end. A load F pushes down at the center. Each wheel pushes up with F over 2. Below, a triangular bending moment diagram peaks at F L over 4 in the center.</desc>
+              <defs>
+                <marker id="ah-load" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/>
+                </marker>
+                <marker id="ah-support" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                  <path d="M0 0 L10 5 L0 10 Z" fill="#6fc3ff"/>
+                </marker>
+                <marker id="ah-dim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M0 0 L10 5 L0 10 Z" fill="#ececec"/>
+                </marker>
+              </defs>
+
+              <!-- Axle and wheels -->
+              <rect class="dg-shape" x="82" y="94" width="316" height="12" rx="2"/>
+              <rect class="dg-shape" x="70" y="60" width="12" height="80" rx="3"/>
+              <rect class="dg-shape" x="398" y="60" width="12" height="80" rx="3"/>
+
+              <!-- Load F at center -->
+              <line class="dg-load" x1="240" y1="20" x2="240" y2="88" stroke-width="3" marker-end="url(#ah-load)"/>
+              <text class="t-load" x="252" y="42" font-size="19">F (load)</text>
+
+              <!-- Reactions F/2 at each end -->
+              <line class="dg-support" x1="76" y1="204" x2="76" y2="148" stroke-width="3" marker-end="url(#ah-support)"/>
+              <line class="dg-support" x1="404" y1="204" x2="404" y2="148" stroke-width="3" marker-end="url(#ah-support)"/>
+              <text class="t-support" x="90" y="186" font-size="19">F/2</text>
+              <text class="t-support" x="390" y="186" font-size="19" text-anchor="end">F/2</text>
+
+              <!-- Span dimension -->
+              <line class="dg-outline" x1="80" y1="226" x2="400" y2="226" stroke-width="1.5" marker-start="url(#ah-dim)" marker-end="url(#ah-dim)"/>
+              <line class="dg-outline" x1="76" y1="214" x2="76" y2="236" stroke-width="1.5"/>
+              <line class="dg-outline" x1="404" y1="214" x2="404" y2="236" stroke-width="1.5"/>
+              <rect x="196" y="212" width="88" height="26" fill="#2c2c2c"/>
+              <text x="240" y="232" font-size="19" text-anchor="middle">L = 56 mm</text>
+
+              <!-- Bending moment diagram -->
+              <polygon points="76,334 240,282 404,334" fill="rgba(255,122,122,0.18)" class="dg-load" stroke-width="2"/>
+              <line class="dg-ground" x1="60" y1="334" x2="420" y2="334"/>
+              <text x="252" y="276" font-size="19">M<tspan font-size="14" dy="4">max</tspan><tspan dy="-4"> = FL/4</tspan></text>
+              <text class="t-muted" x="240" y="360" font-size="16" text-anchor="middle">Bending moment along the axle</text>
+            </svg>
+            <figcaption class="pj-caption" style="text-align:center">Simplified diagram: a side push on the axle while removing supports, treated as a load at the center.</figcaption>
+
+            <div class="pj-eq" aria-label="sigma equals M c over I, which equals 8 F L over pi d cubed">
+              <i>σ</i> =
+              <span class="pj-frac"><span><i>Mc</i></span><span><i>I</i></span></span>
+              =
+              <span class="pj-frac"><span>8<i>FL</i></span><span>π<i>d</i><sup>3</sup></span></span>
+            </div>
+            <p class="pj-takeaway"><i class="bi bi-arrow-right-circle" aria-hidden="true"></i>Stress scales with 1/d³, so going from 3 to 4 mm cuts it by 58%.</p>
+          </figure>
+
+          <details class="pj-math">
+            <summary>See the math: a 4 mm axle stays under typical PLA strength <small>Example</small></summary>
+            <div class="pj-math-body">
+              <span class="pj-label-est">Example: 20 N of side force while removing supports</span>
+              <div class="pj-table-wrap">
+                <table class="pj-table">
+                  <thead><tr><th scope="col">Diameter</th><th scope="col" class="pj-num">Bending stress</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">2 mm</th><td class="pj-num">357 MPa</td></tr>
+                    <tr><th scope="row">3 mm</th><td class="pj-num">106 MPa</td></tr>
+                    <tr><th scope="row">4 mm</th><td class="pj-num">45 MPa</td></tr>
+                    <tr><th scope="row">5 mm</th><td class="pj-num">23 MPa</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Typical PLA strength is about 50 to 60 MPa, and less across print layers.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- ===== 9. Prototypes and Iterations ===== -->
+        <div id="iterations" class="pj-col pj-section">
+          <h2>Prototypes and Iterations</h2>
+          <div class="pj-split">
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/bendy/drawing-wheels.jpg" class="glightbox" data-gallery="test-iter" data-title="Wheelset drawing: 56 mm axle, 4 mm diameter, 15 mm wheels.">
+                <img src="assets/img/portfolio/bendy/drawing-wheels.jpg" alt="SolidWorks drawing of the one-piece wheelset: 56 mm axle, 4 mm diameter, 15 mm wheels.">
+              </a>
+              <figcaption>Wheelset drawing: 56 mm axle at 4 mm diameter.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/bendy/drawing-snap-on.jpg" class="glightbox" data-gallery="test-iter" data-title="Snap-on cap drawing: four 3.7 mm pegs and a 5 mm half-round channel.">
+                <img src="assets/img/portfolio/bendy/drawing-snap-on.jpg" alt="SolidWorks drawing of the snap-on cap with four 3.7 mm pegs and a 5 mm half-round axle channel.">
+              </a>
+              <figcaption>Snap-on cap drawing: 3.7 mm pegs, 5 mm axle channel.</figcaption>
+            </figure>
+          </div>
+
+          <div class="pj-table-wrap pj-iter">
+            <table class="pj-table">
+              <thead><tr><th scope="col">Problem</th><th scope="col">Cause</th><th scope="col">Change</th><th scope="col">Result</th></tr></thead>
+              <tbody>
+                <tr><td>Wheelset axle snapped</td><td>Thin part, support removal</td><td>New print orientation, thicker axle</td><td>Survived cleanup</td></tr>
+                <tr><td>Printed parts didn't fit</td><td>Same clearance everywhere, printer variation</td><td>Clearance set per joint</td><td>Parts snap and move</td></tr>
+                <tr><td>Bug didn't roll freely</td><td>Friction from tight fits</td><td>More clearance; printed together in one file</td><td>Rolls and bends</td></tr>
+                <tr><td>Antennae were a hazard</td><td>Small, breakable</td><td>Painted on</td><td>No loose parts</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== 10. Takeaways ===== -->
+        <div id="takeaways" class="pj-col pj-section">
+          <h2>Takeaways</h2>
+          <div class="pj-summary">
+            <i class="bi bi-check2-square" aria-hidden="true"></i>
+            <p>Material is 65% of the cost, so the best saving is using less plastic.</p>
+          </div>
+          <div class="pj-change">
+            <h3>What I'd change</h3>
+            <ul>
+              <li>Hollow the head, body and thorax to even 2 mm walls.</li>
+              <li>Add draft and ribs.</li>
+              <li>Tighten the drawing tolerances: ±0.6 mm on a 0.6 mm clearance lets parts collide; about ±0.15 mm would not.</li>
+              <li>Test drop strength.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== 11. More photos ===== -->
+        <div id="photos" class="pj-col pj-section">
+          <h2>More Photos</h2>
+          <div class="pj-grid">
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/bendy/body-wings-together.jpg" class="glightbox" data-gallery="test-photos" data-title="Body segment with the wings clipped on.">
+                <img src="assets/img/portfolio/bendy/body-wings-together.jpg" alt="Green body segment with the red wing clip and two spotted wings attached, on red wheels.">
+              </a>
+              <figcaption>Body with wings clipped on.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/bendy/assembled.jpg" class="glightbox" data-gallery="test-photos" data-title="The assembled toy.">
+                <img src="assets/img/portfolio/bendy/assembled.jpg" alt="The assembled bug toy seen from the front, head peg hooked into the body.">
+              </a>
+              <figcaption>The assembled toy.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/bendy/cad-assembly.jpg" class="glightbox" data-gallery="test-photos" data-title="SolidWorks assembly.">
+                <img src="assets/img/portfolio/bendy/cad-assembly.jpg" alt="SolidWorks render of the full bug assembly.">
+              </a>
+              <figcaption>SolidWorks assembly.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer position-relative">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <!-- Project page components -->
+  <script src="assets/js/project.js"></script>
+
+</body>
+
+</html>

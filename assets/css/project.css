@@ -1,0 +1,668 @@
+/*--------------------------------------------------------------
+# Project page components
+# Used only on project detail pages. Inherits fonts and colors
+# from main.css; new colors appear only inside diagrams.
+--------------------------------------------------------------*/
+:root {
+  --pj-card: #2c2c2c;          /* existing .light-background color */
+  --pj-card-2: #323232;        /* existing .light-background surface */
+  --pj-line: color-mix(in srgb, var(--default-color), transparent 88%);
+  --pj-muted: color-mix(in srgb, var(--default-color), transparent 25%);
+  --pj-col: 760px;
+  --pj-wide: 1000px;
+
+  /* Diagram-only colors */
+  --dg-outline: #ececec;
+  --dg-load: #ff7a7a;
+  --dg-support: #6fc3ff;
+  --dg-friction: #ffc857;
+  --dg-good: #7ddc9a;
+}
+
+.pj-page {
+  padding-top: 0;
+}
+
+/* ---------- Columns ---------- */
+.pj-col {
+  max-width: var(--pj-col);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pj-wide {
+  max-width: var(--pj-wide);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pj-section {
+  padding: 48px 0 8px;
+  scroll-margin-top: 72px;
+}
+
+.pj-section > h2,
+.pj-col > h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pj-page h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 28px 0 12px;
+}
+
+.pj-page p {
+  color: var(--pj-muted);
+  line-height: 1.6;
+}
+
+.pj-page strong {
+  color: var(--heading-color);
+}
+
+/* ---------- 1. Banner + summary ---------- */
+.pj-banner {
+  margin: 32px auto 0;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 21 / 8;
+  background: var(--pj-card);
+}
+
+.pj-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pj-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin: 28px 0 18px;
+}
+
+.pj-summary {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: var(--pj-card);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 0 0 8px;
+}
+
+.pj-summary i {
+  font-size: 20px;
+  line-height: 1.4;
+  color: var(--accent-color);
+}
+
+.pj-summary p {
+  margin: 0;
+  color: var(--default-color);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* ---------- 2. Snapshot bar ---------- */
+.pj-snapshot {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pj-snapshot li {
+  background: var(--pj-card);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.pj-snapshot .pj-k {
+  display: block;
+  font-family: var(--nav-font);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pj-muted);
+  margin-bottom: 4px;
+}
+
+.pj-snapshot .pj-v {
+  display: block;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--default-color);
+}
+
+/* ---------- Section menu (sticky) ---------- */
+.pj-menu {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--background-color), transparent 6%);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--pj-line);
+  margin: 28px 0 0;
+}
+
+.pj-menu ul {
+  display: flex;
+  gap: 4px;
+  margin: 0 auto;
+  padding: 10px 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  max-width: var(--pj-wide);
+}
+
+.pj-menu a {
+  display: block;
+  white-space: nowrap;
+  font-family: var(--nav-font);
+  font-size: 14px;
+  color: var(--nav-color);
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.pj-menu a:hover,
+.pj-menu a.active {
+  color: var(--nav-hover-color);
+  background: var(--pj-card);
+}
+
+@media (max-width: 1199px) {
+  /* leave room for the site's fixed menu toggle button */
+  .pj-menu ul {
+    padding-right: 60px;
+  }
+}
+
+/* ---------- Text beside image ---------- */
+.pj-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+  margin: 8px 0 20px;
+}
+
+.pj-split--reverse > :first-child {
+  order: 2;
+}
+
+@media (max-width: 767px) {
+  .pj-split {
+    grid-template-columns: 1fr;
+  }
+
+  .pj-split--reverse > :first-child {
+    order: 0;
+  }
+}
+
+.pj-split ul {
+  padding-left: 20px;
+  margin: 0;
+  color: var(--pj-muted);
+}
+
+.pj-split li {
+  margin-bottom: 6px;
+}
+
+/* ---------- Figures and captions ---------- */
+.pj-fig {
+  margin: 0;
+}
+
+.pj-fig img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  background: var(--pj-card);
+}
+
+.pj-fig figcaption,
+.pj-caption {
+  font-size: 13px;
+  color: var(--pj-muted);
+  margin-top: 8px;
+  line-height: 1.45;
+}
+
+.pj-row3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 8px 0 20px;
+}
+
+.pj-row3 img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (max-width: 575px) {
+  .pj-row3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Tables ---------- */
+.pj-table-wrap {
+  overflow-x: auto;
+  margin: 8px 0 20px;
+  border: 1px solid var(--pj-line);
+  border-radius: 8px;
+}
+
+.pj-table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+  font-size: 15px;
+  color: var(--default-color);
+}
+
+.pj-table th,
+.pj-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--pj-line);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.45;
+}
+
+.pj-table tr:last-child th,
+.pj-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.pj-table thead th {
+  font-family: var(--nav-font);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--pj-muted);
+  background: var(--pj-card-2);
+}
+
+/* shaded label cells */
+.pj-table tbody th {
+  background: var(--pj-card);
+  font-weight: 500;
+  width: 34%;
+  color: var(--pj-muted);
+}
+
+.pj-table td.pj-num,
+.pj-table th.pj-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 3. Decision card ---------- */
+.pj-decision {
+  background: var(--pj-card);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 0 0 20px;
+}
+
+.pj-decision h3 {
+  margin-top: 0;
+}
+
+.pj-decision .pj-table-wrap {
+  background: var(--background-color);
+}
+
+.pj-decision tr.pj-chosen td {
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  color: var(--default-color);
+}
+
+.pj-decision tr.pj-chosen td:first-child {
+  box-shadow: inset 3px 0 0 var(--accent-color);
+  font-weight: 600;
+}
+
+.pj-tag {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--background-color);
+  background: var(--accent-color);
+  border-radius: 10px;
+  vertical-align: 2px;
+}
+
+.pj-why {
+  margin: 0;
+  color: var(--default-color) !important;
+}
+
+.pj-why b {
+  font-weight: 700;
+}
+
+/* ---------- 4. FBD figure ---------- */
+.pj-diagram {
+  background: var(--pj-card);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 8px 0 20px;
+}
+
+.pj-diagram svg {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.pj-diagram--wide svg {
+  max-width: 720px;
+}
+
+.pj-svg text {
+  fill: var(--dg-outline);
+  font-family: var(--default-font);
+}
+
+.pj-svg .dg-outline { stroke: var(--dg-outline); }
+.pj-svg .dg-load { stroke: var(--dg-load); fill: var(--dg-load); }
+.pj-svg .dg-support { stroke: var(--dg-support); fill: var(--dg-support); }
+.pj-svg .dg-friction { stroke: var(--dg-friction); fill: var(--dg-friction); }
+.pj-svg .dg-good { stroke: var(--dg-good); fill: var(--dg-good); }
+.pj-svg text.t-load { fill: var(--dg-load); }
+.pj-svg text.t-support { fill: var(--dg-support); }
+.pj-svg text.t-friction { fill: var(--dg-friction); }
+.pj-svg text.t-good { fill: var(--dg-good); }
+.pj-svg text.t-muted { fill: color-mix(in srgb, var(--dg-outline), transparent 35%); }
+.pj-svg .dg-shape { stroke: var(--dg-outline); stroke-width: 2; fill: rgba(236, 236, 236, 0.08); }
+.pj-svg .dg-ground { stroke: color-mix(in srgb, var(--dg-outline), transparent 55%); stroke-width: 2; }
+
+/* keep SVG labels at least 12px tall on phones */
+@media (max-width: 575px) {
+  .pj-svg .fs-phone { font-size: 23px; }
+}
+
+.pj-eq {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 8px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 22px;
+  color: var(--default-color);
+}
+
+.pj-eq i {
+  font-style: italic;
+}
+
+.pj-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  line-height: 1.15;
+}
+
+.pj-frac > span:first-child {
+  border-bottom: 1.5px solid currentColor;
+  padding: 0 4px 2px;
+}
+
+.pj-frac > span:last-child {
+  padding: 2px 4px 0;
+}
+
+.pj-takeaway {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin: 12px 0 0;
+  color: var(--default-color) !important;
+}
+
+.pj-takeaway i {
+  color: var(--accent-color);
+}
+
+.pj-label-est {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border: 1px solid var(--pj-line);
+  border-radius: 10px;
+  color: var(--pj-muted);
+  margin-bottom: 8px;
+}
+
+/* ---------- "See the math" panel ---------- */
+.pj-math {
+  background: var(--pj-card);
+  border-radius: 8px;
+  margin: 0 0 14px;
+}
+
+.pj-math > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 16px 20px;
+  font-family: var(--heading-font);
+  font-weight: 600;
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.pj-math > summary::-webkit-details-marker {
+  display: none;
+}
+
+.pj-math > summary::before {
+  content: "\F285"; /* bootstrap-icons chevron-right */
+  font-family: "bootstrap-icons";
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+
+.pj-math[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.pj-math > summary small {
+  font-family: var(--nav-font);
+  font-weight: 400;
+  color: var(--pj-muted);
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.pj-math-body {
+  padding: 0 20px 20px;
+}
+
+.pj-math .pj-diagram {
+  background: var(--background-color);
+}
+
+/* ---------- 6. Animated diagram ---------- */
+.pj-anim {
+  background: var(--pj-card);
+  border-radius: 8px;
+  padding: 16px 20px 18px;
+  margin: 8px auto 20px;
+}
+
+.pj-anim svg {
+  display: block;
+  width: 100%;
+  max-width: 680px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.pj-anim-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.pj-anim-bar .pj-caption {
+  margin: 0;
+}
+
+.pj-btn {
+  font-family: var(--nav-font);
+  font-size: 14px;
+  color: var(--default-color);
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 70%);
+  border-radius: 20px;
+  padding: 5px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pj-btn:hover,
+.pj-btn:focus-visible {
+  border-color: var(--accent-color);
+}
+
+.pj-btn[aria-pressed="true"] {
+  background: var(--accent-color);
+  color: var(--background-color);
+}
+
+/* ---------- Numbered steps ---------- */
+.pj-steps {
+  list-style: none;
+  counter-reset: pj-step;
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.pj-steps > li {
+  counter-increment: pj-step;
+  margin-bottom: 24px;
+}
+
+.pj-steps > li > h3::before {
+  content: counter(pj-step) ". ";
+}
+
+/* ---------- 5. Iteration table ---------- */
+.pj-iter .pj-table {
+  min-width: 600px;
+}
+
+.pj-iter td:last-child {
+  color: var(--default-color);
+}
+
+/* ---------- 7. What I'd change ---------- */
+.pj-change {
+  background: var(--pj-card);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 14px 0 20px;
+}
+
+.pj-change h3 {
+  margin-top: 0;
+}
+
+.pj-change ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--pj-muted);
+}
+
+.pj-change li {
+  margin-bottom: 6px;
+}
+
+/* ---------- 8. Photo grid ---------- */
+.pj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin: 8px 0 20px;
+}
+
+.pj-grid a {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.pj-grid img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.pj-grid a:hover img {
+  transform: scale(1.03);
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 575px) {
+  .pj-title {
+    font-size: 28px;
+  }
+
+  .pj-banner {
+    aspect-ratio: 16 / 9;
+  }
+
+  .pj-diagram,
+  .pj-anim,
+  .pj-decision {
+    padding: 14px;
+  }
+
+  .pj-anim-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pj-eq {
+    font-size: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pj-grid img,
+  .pj-math > summary::before {
+    transition: none;
+  }
+}
