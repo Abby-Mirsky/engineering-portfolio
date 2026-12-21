@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Project Details</title>
-  <meta name="description" content="">
+  <title>Underwater Robot | Abby Mirsky</title>
+  <meta name="description" content="A remote-controlled catamaran that crosses a pool, lowers a module 8 ft, identifies targets by material and brings them up in order.">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -26,14 +26,8 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: SnapFolio
-  * Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
-  * Updated: Jul 21 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!-- Project page components -->
+  <link href="assets/css/project.css" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
@@ -44,13 +38,13 @@
     <div class="header-container d-flex flex-column align-items-start">
       <nav id="navmenu" class="navmenu">
         <ul>
-          <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-          <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
-          <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Work Experience</a></li>
-          <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-          <li><a href="index.html#extracurriculars"><i class="bi bi-envelope navicon"></i> Extracurriculars</a></li>
-          <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-        </ul>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Work Experience</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="index.html#extracurriculars"><i class="bi bi-envelope navicon"></i> Extracurriculars</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+    </ul>
       </nav>
 
       <div class="social-links text-center">
@@ -71,130 +65,735 @@
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li class="current">Portfolio Details</li>
+            <li class="current">Underwater Robot</li>
           </ol>
         </nav>
       </div>
     </div><!-- End Page Title -->
 
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
+    <section class="section pj-page">
+      <div class="container">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <!-- ===== 1. Video, photos, title, summary ===== -->
+        <div class="pj-wide" style="margin-top:32px">
+          <div class="pj-video">
+            <iframe src="https://www.youtube.com/embed/u6GU14vrSkc" title="Underwater robot running the challenge" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+        <div class="pj-wide pj-banner-pair" style="margin-top:12px">
+          <div><img src="assets/img/portfolio/pw/boat.jpeg" alt="The catamaran floating in the pool, with a pink electronics box raised above two black hulls."></div>
+          <div><img class="pj-contain" src="assets/img/portfolio/pw/assembly.PNG" alt="CAD assembly of the boat: two black hulls joined by a frame, with the pink electronics box on posts."></div>
+        </div>
+        <div class="pj-col">
+          <p class="pj-caption" style="text-align:center">The boat in the pool (left) and the CAD assembly (right).</p>
+          <h1 class="pj-title">Underwater Robot</h1>
+          <div class="pj-summary">
+            <i class="bi bi-lightbulb" aria-hidden="true"></i>
+            <p>A remote-controlled catamaran that crosses a pool, lowers a module 8 ft, identifies targets by material and brings them up in order.</p>
+          </div>
 
-<div class="row gy-4">
-
-  <!-- LEFT COLUMN — SLIDER -->
-  <div class="col-lg-8">
-    <div class="portfolio-details-slider swiper init-swiper">
-
-      <script type="application/json" class="swiper-config">
-        {
-          "loop": true,
-          "speed": 600,
-          "autoplay": {
-            "delay": 5000
-          },
-          "slidesPerView": "auto",
-          "pagination": {
-            "el": ".swiper-pagination",
-            "type": "bullets",
-            "clickable": true
-          }
-        }
-      </script>
-
-      <div class="swiper-wrapper align-items-center">
-
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/pw/assembly.PNG" class="img-fluid" loading="lazy">
+          <ul class="pj-snapshot" aria-label="Project snapshot">
+            <li><span class="pj-k">Role</span><span class="pj-v">Mechanical design lead: modeled the hulls, the electronics platform and the structure joining the hulls</span></li>
+            <li><span class="pj-k">Team</span><span class="pj-v">Team project, optional design challenge</span></li>
+            <li><span class="pj-k">Dates</span><span class="pj-v">Sept to Dec 2025</span></li>
+            <li><span class="pj-k">Tools</span><span class="pj-v">SolidWorks, 3D printing, epoxy sealing</span></li>
+            <li><span class="pj-k">Result</span><span class="pj-v">Completed the full challenge; our boat inspired the next year's challenge</span></li>
+          </ul>
         </div>
 
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/pw/boat.jpeg" class="img-fluid" loading="lazy">
+        <nav class="pj-menu" aria-label="On this page">
+          <ul>
+            <li><a href="#problem">Problem</a></li>
+            <li><a href="#criteria">Criteria</a></li>
+            <li><a href="#solution">Solution</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#decisions">Decisions</a></li>
+            <li><a href="#engineering">Engineering</a></li>
+            <li><a href="#iterations">Iterations</a></li>
+            <li><a href="#takeaways">Takeaways</a></li>
+            <li><a href="#photos">Photos</a></li>
+          </ul>
+        </nav>
+
+        <!-- ===== 3. The Problem ===== -->
+        <div id="problem" class="pj-col pj-section">
+          <h2>The Problem</h2>
+          <div class="pj-split">
+            <p>The challenge: cross a pool, reach targets 8 ft down, tell steel, aluminum and plastic apart, and bring them up in order.</p>
+            <figure class="pj-fig">
+              <svg class="pj-svg" viewBox="0 0 480 300" role="img" aria-labelledby="pool-t pool-d" style="width:100%;height:auto;background:#2c2c2c;border-radius:8px">
+                <title id="pool-t">The challenge</title>
+                <desc id="pool-d">Side view of a pool. A boat floats at the surface and must cross it. Three targets made of steel, aluminum and plastic sit on the floor 8 feet down.</desc>
+                <defs><marker id="ah-pool" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ececec"/></marker></defs>
+                <rect x="20" y="80" width="440" height="190" fill="rgba(111,195,255,0.08)"/>
+                <line class="dg-support" x1="20" y1="80" x2="460" y2="80" stroke-width="2" stroke-dasharray="6 5"/>
+                <line class="dg-ground" x1="20" y1="270" x2="460" y2="270"/>
+                <rect class="dg-shape" x="40" y="70" width="110" height="16" rx="8"/>
+                <rect class="dg-shape" x="70" y="40" width="50" height="22" rx="3"/>
+                <line class="dg-outline" x1="80" y1="62" x2="80" y2="70" stroke-width="2"/><line class="dg-outline" x1="110" y1="62" x2="110" y2="70" stroke-width="2"/>
+                <line class="dg-outline" x1="165" y1="40" x2="300" y2="40" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ah-pool)"/>
+                <text x="172" y="30" font-size="19">cross</text>
+                <line class="dg-outline" x1="440" y1="88" x2="440" y2="262" stroke-width="1.5" marker-start="url(#ah-pool)" marker-end="url(#ah-pool)"/>
+                <text x="430" y="182" font-size="19" text-anchor="end">8 ft</text>
+                <rect class="dg-shape" x="168" y="254" width="20" height="16"/>
+                <circle class="dg-shape" cx="270" cy="261" r="9"/>
+                <path class="dg-shape" d="M342 270 L354 250 L366 270 Z"/>
+                <text x="178" y="240" font-size="19" text-anchor="middle">steel</text>
+                <text x="270" y="240" font-size="19" text-anchor="middle">aluminum</text>
+                <text x="354" y="240" font-size="19" text-anchor="middle">plastic</text>
+              </svg>
+              <figcaption>Simplified diagram of the challenge.</figcaption>
+            </figure>
+          </div>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <tbody>
+                <tr><th scope="row">Challenge</th><td>Optional design challenge, team project</td></tr>
+                <tr><th scope="row">Controller</th><td>ESP32 microcontroller; a teammate wrote the control code</td></tr>
+                <tr><th scope="row">My part</th><td>CAD of the hulls, the electronics platform and the structure joining the hulls</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/pw/electronics.jpeg" class="img-fluid" loading="lazy">
+        <!-- ===== 4. Key Design Criteria ===== -->
+        <div id="criteria" class="pj-col pj-section">
+          <h2>Key Design Criteria</h2>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <thead><tr><th scope="col">Need</th><th scope="col">How the design meets it</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Reach 8 ft down</th><td>A winch with four lines lowers a module</td></tr>
+                <tr><th scope="row">Tell materials apart</th><td>An inductive sensor and a magnetic sensor</td></tr>
+                <tr><th scope="row">Keep electronics dry</th><td>An open box raised on PVC posts above the hulls</td></tr>
+                <tr><th scope="row">Stay upright</th><td>Two wide-set hulls</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
 
+        <!-- ===== 5. The Solution ===== -->
+        <div id="solution" class="pj-col pj-section">
+          <h2>The Solution</h2>
+          <div class="pj-split pj-split--reverse">
+            <ul>
+              <li>Catamaran with two wide-set hulls</li>
+              <li>Electronics in an open box on PVC posts</li>
+              <li>Two motors wind four lines to lower and raise the module</li>
+              <li>Two yes/no sensors identify each target's material</li>
+            </ul>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/pw/electronics.jpeg" alt="Top view of the open electronics box between the hulls, with wiring, two motors and spools on each side." loading="lazy">
+              <figcaption>The open electronics box, seen from above.</figcaption>
+            </figure>
+          </div>
+        </div>
 
+        <!-- ===== 6. How It Works ===== -->
+        <div id="how" class="pj-section">
+          <ol class="pj-steps pj-col">
+            <li style="margin-bottom:0">
+              <h2 style="font-size:26px;font-weight:700;margin:0 0 16px">How It Works</h2>
+              <h3>Cross, lower, identify, lift</h3>
+              <p>The boat drives over a target, lowers the module, checks the material with its sensors, then lifts the target and returns.</p>
+            </li>
+          </ol>
 
-      </div>
+          <figure class="pj-anim pj-wide" data-anim="robot-mission">
+            <svg class="pj-svg" viewBox="0 0 560 300" role="img" aria-labelledby="mis-t mis-d">
+              <title id="mis-t">Mission sequence</title>
+              <desc id="mis-d">Side view. The boat crosses the pool, lowers the module on its lines to the floor, the sensor lights up on a target, the module lifts the target, and the boat returns.</desc>
+              <rect x="0" y="70" width="560" height="210" fill="rgba(111,195,255,0.08)"/>
+              <line class="dg-support" x1="0" y1="70" x2="560" y2="70" stroke-width="2" stroke-dasharray="6 5"/>
+              <line class="dg-ground" x1="0" y1="280" x2="560" y2="280"/>
+              <rect class="dg-shape" x="348" y="266" width="24" height="14"/>
+              <circle class="dg-shape" cx="520" cy="271" r="9"/>
+              <text class="fs-phone" x="300" y="300" font-size="19" text-anchor="middle" dy="-8">targets</text>
+              <g data-part="all">
+                <line data-part="line1" class="dg-outline" x1="82" y1="40" x2="74" y2="84" stroke-width="1.5"/>
+                <line data-part="line2" class="dg-outline" x1="98" y1="40" x2="106" y2="84" stroke-width="1.5"/>
+                <g data-part="target"><rect class="dg-shape" x="428" y="262" width="24" height="18" style="fill:rgba(236,236,236,0.45)"/></g>
+                <g data-part="boat">
+                  <rect class="dg-shape" x="-70" y="62" width="140" height="16" rx="8"/>
+                  <line class="dg-outline" x1="-30" y1="40" x2="-30" y2="62" stroke-width="2"/>
+                  <line class="dg-outline" x1="30" y1="40" x2="30" y2="62" stroke-width="2"/>
+                  <rect class="dg-shape" x="-40" y="18" width="80" height="22" rx="3"/>
+                  <text class="fs-phone" x="-48" y="36" font-size="19" text-anchor="end">Boat</text>
+                </g>
+                <g data-part="module">
+                  <rect class="dg-shape" x="-20" y="0" width="40" height="22" rx="2"/>
+                  <line class="dg-outline" x1="20" y1="8" x2="40" y2="8" stroke-width="2"/>
+                  <line class="dg-outline" x1="20" y1="16" x2="40" y2="16" stroke-width="2"/>
+                  <circle data-part="glow" cx="36" cy="12" r="7" fill="#7ddc9a" style="opacity:0"/>
+                  <text class="fs-phone" x="-26" y="17" font-size="19" text-anchor="end">Module</text>
+                </g>
+              </g>
+            </svg>
+            <div class="pj-anim-bar">
+              <figcaption class="pj-caption">Simplified diagram, side view. The green light is the sensor reading a target.</figcaption>
+              <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+            </div>
+          </figure>
 
-      <div class="swiper-pagination"></div>
-    </div>
-  </div> <!-- ✅ THIS closes the slider column correctly -->
+          <ol class="pj-steps pj-col" style="counter-reset: pj-step 1">
+            <li style="margin-bottom:0">
+              <h3>Inside the box: the winch</h3>
+              <p>Each motor turns its own shaft through a toothed belt. Each shaft carries a spool on each end, outside the walls, and each spool's line holds one corner of the module.</p>
+            </li>
+          </ol>
 
-  <!-- RIGHT COLUMN — PROJECT INFO -->
-  <div class="col-lg-4">
-    <div class="portfolio-info" data-aos="fade-left" data-aos-delay="200">
-      <h3>Project Information</h3>
-      <ul>
-        <li><strong>Category</strong>: Robotics</li>
-        <li><strong>Project timeline</strong>: September-December 2025</li>
-      </ul>
-    </div>
+          <figure class="pj-anim pj-wide" data-anim="robot-drive">
+            <svg class="pj-svg" viewBox="0 0 480 330" role="img" aria-labelledby="drv-t drv-d">
+              <title id="drv-t">Winch drivetrain, top view</title>
+              <desc id="drv-d">Top view of the box. Two parallel shafts cross it. Shaft A and its two spools are blue; shaft B and its two spools are yellow. Each shaft is turned by its own motor through a belt and pulley. As the motors turn, the belts move, the four spools rotate and the module lowers, staying level.</desc>
+              <rect class="dg-shape" x="90" y="50" width="240" height="240" rx="4" style="fill:rgba(236,236,236,0.04)"/>
+              <!-- shaft A (blue) -->
+              <line x1="56" y1="100" x2="364" y2="100" stroke="#6fc3ff" stroke-width="6"/>
+              <rect x="50" y="84" width="26" height="32" rx="4" fill="rgba(111,195,255,0.3)" stroke="#6fc3ff" stroke-width="2"/>
+              <rect x="344" y="84" width="26" height="32" rx="4" fill="rgba(111,195,255,0.3)" stroke="#6fc3ff" stroke-width="2"/>
+              <!-- shaft B (yellow) -->
+              <line x1="56" y1="240" x2="364" y2="240" stroke="#ffc857" stroke-width="6"/>
+              <rect x="50" y="224" width="26" height="32" rx="4" fill="rgba(255,200,87,0.3)" stroke="#ffc857" stroke-width="2"/>
+              <rect x="344" y="224" width="26" height="32" rx="4" fill="rgba(255,200,87,0.3)" stroke="#ffc857" stroke-width="2"/>
+              <!-- spool stripes (move to show rotation) -->
+              <clipPath id="spA1"><rect x="50" y="84" width="26" height="32" rx="4"/></clipPath>
+              <clipPath id="spA2"><rect x="344" y="84" width="26" height="32" rx="4"/></clipPath>
+              <clipPath id="spB1"><rect x="50" y="224" width="26" height="32" rx="4"/></clipPath>
+              <clipPath id="spB2"><rect x="344" y="224" width="26" height="32" rx="4"/></clipPath>
+              <g clip-path="url(#spA1)"><g data-stripes stroke="#6fc3ff" stroke-width="2"><line x1="50" y1="72" x2="76" y2="72"/><line x1="50" y1="84" x2="76" y2="84"/><line x1="50" y1="96" x2="76" y2="96"/><line x1="50" y1="108" x2="76" y2="108"/></g></g>
+              <g clip-path="url(#spA2)"><g data-stripes stroke="#6fc3ff" stroke-width="2"><line x1="344" y1="72" x2="370" y2="72"/><line x1="344" y1="84" x2="370" y2="84"/><line x1="344" y1="96" x2="370" y2="96"/><line x1="344" y1="108" x2="370" y2="108"/></g></g>
+              <g clip-path="url(#spB1)"><g data-stripes stroke="#ffc857" stroke-width="2"><line x1="50" y1="212" x2="76" y2="212"/><line x1="50" y1="224" x2="76" y2="224"/><line x1="50" y1="236" x2="76" y2="236"/><line x1="50" y1="248" x2="76" y2="248"/></g></g>
+              <g clip-path="url(#spB2)"><g data-stripes stroke="#ffc857" stroke-width="2"><line x1="344" y1="212" x2="370" y2="212"/><line x1="344" y1="224" x2="370" y2="224"/><line x1="344" y1="236" x2="370" y2="236"/><line x1="344" y1="248" x2="370" y2="248"/></g></g>
+              <!-- motor A + belt to shaft A -->
+              <rect data-belt x="128" y="92" width="24" height="76" rx="12" fill="none" stroke="#ececec" stroke-width="3" stroke-dasharray="6 5"/>
+              <circle class="dg-shape" cx="140" cy="100" r="11"/>
+              <rect class="dg-shape" x="116" y="146" width="48" height="40" rx="4"/>
+              <circle class="dg-shape" cx="140" cy="166" r="11"/>
+              <g data-spoke data-cx="140" data-cy="166"><line x1="140" y1="157" x2="140" y2="175" stroke="#ececec" stroke-width="2"/></g>
+              <g data-spoke data-cx="140" data-cy="100"><line x1="140" y1="91" x2="140" y2="109" stroke="#ececec" stroke-width="2"/></g>
+              <!-- motor B + belt to shaft B -->
+              <rect data-belt x="268" y="172" width="24" height="76" rx="12" fill="none" stroke="#ececec" stroke-width="3" stroke-dasharray="6 5"/>
+              <circle class="dg-shape" cx="280" cy="240" r="11"/>
+              <rect class="dg-shape" x="256" y="154" width="48" height="40" rx="4"/>
+              <circle class="dg-shape" cx="280" cy="174" r="11"/>
+              <g data-spoke data-cx="280" data-cy="174"><line x1="280" y1="165" x2="280" y2="183" stroke="#ececec" stroke-width="2"/></g>
+              <g data-spoke data-cx="280" data-cy="240"><line x1="280" y1="231" x2="280" y2="249" stroke="#ececec" stroke-width="2"/></g>
+              <!-- labels -->
+              <text x="200" y="88" font-size="19" fill="#6fc3ff" style="fill:#6fc3ff">Shaft A</text>
+              <text x="110" y="276" font-size="19" fill="#ffc857" style="fill:#ffc857">Shaft B</text>
+              <text x="140" y="210" font-size="19" text-anchor="middle">Motor</text>
+              <text x="280" y="146" font-size="19" text-anchor="middle">Motor</text>
+              <text x="158" y="132" font-size="19">Belt</text>
+              <text x="250" y="276" font-size="19">Pulley</text>
+              <text x="63" y="76" font-size="19" text-anchor="middle">Spool</text>
+              <!-- module depth gauge -->
+              <text x="430" y="40" font-size="19" text-anchor="middle">Module</text>
+              <line class="dg-ground" x1="430" y1="50" x2="430" y2="290" stroke-dasharray="3 5"/>
+              <line data-gauge-line class="dg-outline" x1="418" y1="50" x2="418" y2="70" stroke-width="1.5"/>
+              <line data-gauge-line class="dg-outline" x1="442" y1="50" x2="442" y2="70" stroke-width="1.5"/>
+              <g data-part="gauge-module"><rect class="dg-shape" x="412" y="0" width="36" height="20" rx="2"/></g>
+            </svg>
+            <div class="pj-anim-bar">
+              <figcaption class="pj-caption">Simplified diagram, top view. On the right, the module lowers level.</figcaption>
+              <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+            </div>
+          </figure>
 
-</div>
-
-          <div class="col-lg-12">
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-                <h2>Project Overview</h2>
-                <p>For this project, my team of four students joined a design challenge where we were tasked with designing a robot that could swim across a pool and retrieve underwater objects at the bottom end. The challenge also required that we detect the materials of each underwater item—steel, aluminum, and plastic—and retrieve the appropriate treasures in sequence.</p>
-               
-                <p>Our team developed and prototyped an Arduino-controlled robot with swimming, object detection, and retrieval capabilities to identify and recover specific underwater materials. Additionally, we designed a retrieval mechanism that enabled precise underwater object capture and surface delivery.
-                </p>
-                <p>For this project, I led CAD design for the hulls and central console to create a hydrodynamic, water-stable robotic vessel.</p>
-
-                <div style="margin-top: 20px;">
-                  <iframe width="100%" height="450"
-                          src="https://www.youtube.com/embed/u6GU14vrSkc"
-                          title="Underwater Robotics Project"
-                          frameborder="0"
-                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                          referrerpolicy="strict-origin-when-cross-origin"
-                          allowfullscreen>
-                  </iframe>
-                </div>
-
-                <div class="features mt-4">
-                <h3>Skills</h3>
-                <div class="row gy-3">
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
-                      <i class="bi bi-check-circle-fill"></i>
-                      <h4>Arduino Programming</h4>
-                      <p>C++ and Arduino configurations</p>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
-                      <i class="bi bi-shield-check"></i>
-                      <h4>CAD</h4>
-                      <p>Extensive use of SolidWorks</p>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="600">
-                      <i class="bi bi-graph-up"></i>
-                      <h4>Integration</h4>
-                      <p>Integrated physical part design, purchased materials (pulleys, motors, etc.), and programming while creating a structurally sound and waterproof design</p>
-                    </div>
-             
-                  </div>
-                </div>
-              </div>
+          <div class="pj-col">
+            <ol class="pj-flow" aria-label="Power path">
+              <li>Motor</li><li>Belt</li><li>Pulley</li><li>Shaft</li><li>2 spools</li><li>2 lines</li><li>Module</li>
+            </ol>
+            <div class="pj-pair">
+              <figure class="pj-diagram" style="margin:0">
+                <svg class="pj-svg" viewBox="0 0 480 300" role="img" aria-labelledby="sd-t sd-d">
+                  <title id="sd-t">Drivetrain, side view of one motor</title>
+                  <desc id="sd-d">Inside the box: the motor sits low on one side, next to curved slots. A belt runs diagonally up to the shaft pulley near the top. The spool sits outside the wall, drawn dashed. The electronics sit on the floor of the box.</desc>
+                  <rect class="dg-shape" x="40" y="30" width="400" height="240" rx="4" style="fill:rgba(236,236,236,0.04)"/>
+                  <path d="M58 120 A80 80 0 0 0 58 230" fill="none" stroke="#ececec" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+                  <path d="M74 112 A90 90 0 0 0 74 236" fill="none" stroke="#ececec" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+                  <rect class="dg-shape" x="96" y="140" width="64" height="64" rx="4" transform="rotate(-20 128 172)"/>
+                  <circle class="dg-shape" cx="128" cy="172" r="12"/>
+                  <circle class="dg-shape" cx="330" cy="86" r="22"/>
+                  <circle cx="330" cy="86" r="46" fill="none" stroke="#ececec" stroke-width="2" stroke-dasharray="6 5"/>
+                  <line class="dg-outline" x1="124" y1="160" x2="324" y2="64" stroke-width="2.5"/>
+                  <line class="dg-outline" x1="132" y1="184" x2="338" y2="107" stroke-width="2.5"/>
+                  <rect class="dg-shape" x="160" y="226" width="200" height="34" rx="3"/>
+                  <text x="260" y="250" font-size="19" text-anchor="middle">Electronics</text>
+                  <text x="128" y="230" font-size="19" text-anchor="middle">Motor</text>
+                  <text x="230" y="150" font-size="19">Belt</text>
+                  <text x="330" y="160" font-size="19" text-anchor="middle">Pulley</text>
+                  <text x="380" y="40" font-size="19" text-anchor="middle" dy="10">Spool</text>
+                  <text x="56" y="100" font-size="19">Slots</text>
+                </svg>
+                <figcaption class="pj-caption" style="text-align:center">Side view of one motor. The dashed circle is the spool, outside the wall.</figcaption>
+              </figure>
+              <figure class="pj-fig">
+                <img src="assets/img/portfolio/pw/electronics-diagram.jpg" alt="Hand-drawn wiring diagram: battery to two ESCs and motors, a DC-DC converter to the ESP32, and two sensors." loading="lazy" style="background:#fff">
+                <figcaption>Team electronics diagram.</figcaption>
+              </figure>
             </div>
           </div>
 
+          <ol class="pj-steps pj-col" style="counter-reset: pj-step 2;margin-top:24px">
+            <li style="margin-bottom:0">
+              <h3>The module</h3>
+              <p>An open-top box with a fork-shaped grabber at the front and hanging disc weights at the back. Because the box is open, it floods, so it sinks instead of floating like a sealed box.</p>
+            </li>
+          </ol>
+          <div class="pj-col">
+            <figure class="pj-diagram">
+              <svg class="pj-svg" viewBox="0 0 480 300" role="img" aria-labelledby="mod-t mod-d">
+                <title id="mod-t">The module, side view</title>
+                <desc id="mod-d">An open-top square box. A line runs up from each top corner. A fork-shaped grabber sticks out the front, where the camera and material sensors were planned. A hook bracket at the back holds round disc weights on hook stems.</desc>
+                <line class="dg-outline" x1="170" y1="40" x2="170" y2="120" stroke-width="1.5"/>
+                <line class="dg-outline" x1="310" y1="40" x2="310" y2="120" stroke-width="1.5"/>
+                <text x="240" y="32" font-size="19" text-anchor="middle">Line at each top corner</text>
+                <path class="dg-shape" d="M170 120 V230 H310 V120" style="fill:rgba(236,236,236,0.06)"/>
+                <line x1="170" y1="170" x2="310" y2="170" stroke="#6fc3ff" stroke-width="1.5" stroke-dasharray="5 4"/>
+                <text x="240" y="205" font-size="19" text-anchor="middle">floods</text>
+                <path class="dg-shape" d="M310 200 H420 M310 222 H420 M330 200 V222" style="fill:none"/>
+                <circle cx="404" cy="211" r="6" fill="#7ddc9a"/>
+                <text x="470" y="258" font-size="19" text-anchor="end">Fork grabber:</text>
+                <text x="470" y="282" font-size="19" text-anchor="end">camera, sensors</text>
+                <line class="dg-outline" x1="400" y1="240" x2="402" y2="220" stroke-width="1.2"/>
+                <path class="dg-shape" d="M170 140 H118 V156" style="fill:none"/>
+                <path class="dg-shape" d="M130 140 V156" style="fill:none"/>
+                <circle class="dg-shape" cx="118" cy="174" r="16"/>
+                <circle class="dg-shape" cx="138" cy="190" r="16"/>
+                <text x="20" y="250" font-size="19">Disc weights</text>
+                <text x="20" y="274" font-size="19">on hooks</text>
+              </svg>
+              <figcaption class="pj-caption" style="text-align:center">Simplified diagram. The weights were scrap metal from the foundry.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- ===== 7. Design Decisions ===== -->
+        <div id="decisions" class="pj-col pj-section">
+          <h2>Design Decisions</h2>
+
+          <div class="pj-decision">
+            <h3>Submarine or boat?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Downside</th></tr></thead>
+                <tbody>
+                  <tr><td>Submarine (sealed polycarbonate tube)</td><td>Faster, more agile</td><td>One leak can kill the electronics; needs depth control</td></tr>
+                  <tr class="pj-chosen"><td>Boat that lowers a module <span class="pj-tag">Chosen</span></td><td>Electronics stay dry; standard parts</td><td>Lines can tangle; raised weight</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-why"><b>Why:</b> reliability.</p>
+            <figure class="pj-fig" style="max-width:360px;margin-top:14px">
+              <a href="assets/img/portfolio/pw/sketch-boat.jpg" class="glightbox" data-gallery="robot-sketches" data-title="Team brainstorming sketch, September 2025">
+                <img src="assets/img/portfolio/pw/sketch-boat.jpg" alt="Notebook page dated 09/02/2025: brainstorm sketches of a boat from the side, back and front, with thrusters and a rudder." loading="lazy">
+              </a>
+              <figcaption>Team brainstorming sketch, September 2025.</figcaption>
+            </figure>
+          </div>
+
+          <div class="pj-decision">
+            <h3>How do we reach 8 ft down?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Downside</th></tr></thead>
+                <tbody>
+                  <tr><td>Scissor lift</td><td>Rigid, no swinging</td><td>Many joints; hard to fold 8 ft of travel into a small height</td></tr>
+                  <tr class="pj-chosen"><td>Winch with four lines <span class="pj-tag">Chosen</span></td><td>Light, compact, easy to extend</td><td>Flexible; lines must pay out evenly</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="pj-pair" style="margin-top:14px">
+              <figure class="pj-fig">
+                <a href="assets/img/portfolio/pw/sketch-lift-winch-claw.jpg" class="glightbox" data-gallery="robot-sketches" data-title="Scissor lift, winch and claw sketches">
+                  <img src="assets/img/portfolio/pw/sketch-lift-winch-claw.jpg" alt="Notebook sketches of a scissor lift, a winch with a spool, and a claw, each with magnetic and non-ferrous detectors." loading="lazy">
+                </a>
+                <figcaption>Scissor lift, winch and claw ideas.</figcaption>
+              </figure>
+              <figure class="pj-fig">
+                <a href="assets/img/portfolio/pw/sketch-four-line-module.jpg" class="glightbox" data-gallery="robot-sketches" data-title="Boat with a module hanging from lines">
+                  <img src="assets/img/portfolio/pw/sketch-four-line-module.jpg" alt="Digital sketch of a yellow boat with motors and pulley strings holding a blue grabbing module, with a fork-shaped grabber and a sensor." loading="lazy" style="background:#fff">
+                </a>
+                <figcaption>The module hanging from lines, with a fork grabber.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="pj-decision">
+            <h3>How do we tell materials apart?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Material</th><th scope="col">Inductive sensor</th><th scope="col">Magnetic sensor</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Plastic</th><td>No</td><td>No</td></tr>
+                  <tr><th scope="row">Aluminum</th><td>Yes</td><td>No</td></tr>
+                  <tr><th scope="row">Steel</th><td>Yes</td><td>Yes</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-takeaway"><i class="bi bi-arrow-right-circle" aria-hidden="true"></i>Two simple yes/no sensors separate three materials.</p>
+          </div>
+
+          <div class="pj-decision">
+            <h3>Waterproof the electronics or lift them?</h3>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Option</th><th scope="col">Upside</th><th scope="col">Downside</th></tr></thead>
+                <tbody>
+                  <tr><td>Waterproof box</td><td>Low center of gravity</td><td>Every wire is a possible leak</td></tr>
+                  <tr class="pj-chosen"><td>Open box on PVC posts <span class="pj-tag">Chosen</span></td><td>No sealing; easy access</td><td>Higher center of gravity</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-why"><b>Why:</b> fewer ways to fail.</p>
+          </div>
+        </div>
+
+        <!-- ===== 8. The Engineering ===== -->
+        <div id="engineering" class="pj-col pj-section">
+          <h2>The Engineering</h2>
+          <h3>Why the module tangled</h3>
+          <p>The two spools on one shaft always turn together. The mismatch was between shaft A and shaft B, so one edge of the module dropped lower than the other and it tilted.</p>
+
+          <div class="pj-pair">
+            <figure class="pj-diagram" style="margin:0">
+              <svg class="pj-svg" viewBox="0 0 300 290" role="img" aria-labelledby="lv-t lv-d">
+                <title id="lv-t">Level module free body diagram</title>
+                <desc id="lv-d">The module hangs level. Two line tensions 2 T A and 2 T B pull up at its top corners, buoyancy B pushes up, and weight W pulls down.</desc>
+                <defs>
+                  <marker id="ah-s3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#6fc3ff"/></marker>
+                  <marker id="ah-l3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker>
+                </defs>
+                <text x="150" y="24" font-size="19" text-anchor="middle">Level</text>
+                <line class="dg-ground" x1="90" y1="40" x2="90" y2="140" stroke-dasharray="4 4"/>
+                <line class="dg-ground" x1="210" y1="40" x2="210" y2="140" stroke-dasharray="4 4"/>
+                <rect class="dg-shape" x="80" y="140" width="140" height="50" rx="3"/>
+                <line class="dg-support" x1="90" y1="138" x2="90" y2="80" stroke-width="3" marker-end="url(#ah-s3)"/>
+                <line class="dg-support" x1="210" y1="138" x2="210" y2="80" stroke-width="3" marker-end="url(#ah-s3)"/>
+                <text class="t-support" x="82" y="110" font-size="19" text-anchor="end">2T<tspan font-size="19" dy="0">A</tspan></text>
+                <text class="t-support" x="218" y="110" font-size="19">2TB</text>
+                <line class="dg-support" x1="130" y1="270" x2="130" y2="196" stroke-width="3" marker-end="url(#ah-s3)"/>
+                <text class="t-support" x="120" y="262" font-size="19" text-anchor="end">B</text>
+                <line class="dg-load" x1="170" y1="165" x2="170" y2="268" stroke-width="3" marker-end="url(#ah-l3)"/>
+                <text class="t-load" x="180" y="262" font-size="19">W</text>
+              </svg>
+              <figcaption class="pj-caption" style="text-align:center">Level and balanced: each line carries (W − B)/4.</figcaption>
+            </figure>
+            <figure class="pj-diagram" style="margin:0">
+              <svg class="pj-svg" viewBox="0 0 300 290" role="img" aria-labelledby="tl-t tl-d">
+                <title id="tl-t">Tilted module</title>
+                <desc id="tl-d">Shaft A has paid out more line, so the A edge of the module hangs lower than the B edge and the module tilts.</desc>
+                <text x="150" y="24" font-size="19" text-anchor="middle">Tilted</text>
+                <line class="dg-outline" x1="90" y1="40" x2="76.7" y2="152.6" stroke-width="2"/>
+                <line class="dg-outline" x1="210" y1="40" x2="214.6" y2="128.2" stroke-width="2"/>
+                <rect class="dg-shape" x="80" y="140" width="140" height="50" rx="3" transform="rotate(-10 150 165)"/>
+                <text class="t-support" x="150" y="250" font-size="19" text-anchor="middle">A edge hangs lower</text>
+                <text x="230" y="110" font-size="19">B</text>
+                <text x="56" y="100" font-size="19" text-anchor="end" dx="20">A</text>
+              </svg>
+              <figcaption class="pj-caption" style="text-align:center">Shaft A paid out more line, so its edge hangs lower.</figcaption>
+            </figure>
+          </div>
+          <div class="pj-eq" aria-label="2 T A plus 2 T B plus B equals W">
+            2<i>T</i><sub>A</sub> + 2<i>T</i><sub>B</sub> + <i>B</i> = <i>W</i>
+          </div>
+
+          <figure class="pj-anim" data-anim="robot-tangle">
+            <svg class="pj-svg" viewBox="0 0 560 300" role="img" aria-labelledby="tg-t tg-d">
+              <title id="tg-t">How the lines tangled</title>
+              <desc id="tg-d">Two spools at the top, A on the left and B on the right, each with two lines to the module. In the Before view, shaft A turns 5 percent faster, so its edge drops, the module tilts, swings and twists, and the lines cross. In the After view, the module lowers steadily and stays nearly level.</desc>
+              <line class="dg-ground" x1="100" y1="40" x2="460" y2="40"/>
+              <circle cx="162" cy="40" r="18" fill="rgba(111,195,255,0.3)" stroke="#6fc3ff" stroke-width="2"/>
+              <g data-spoke="a"><line x1="162" y1="24" x2="162" y2="56" stroke="#6fc3ff" stroke-width="2"/></g>
+              <circle cx="398" cy="40" r="18" fill="rgba(255,200,87,0.3)" stroke="#ffc857" stroke-width="2"/>
+              <g data-spoke="b"><line x1="398" y1="24" x2="398" y2="56" stroke="#ffc857" stroke-width="2"/></g>
+              <text x="132" y="46" font-size="19" text-anchor="end" fill="#6fc3ff" style="fill:#6fc3ff">Shaft A</text>
+              <text x="428" y="46" font-size="19" fill="#ffc857" style="fill:#ffc857">Shaft B</text>
+              <line data-line="af" x1="150" y1="40" x2="205" y2="53" stroke="#6fc3ff" stroke-width="2"/>
+              <line data-line="ab" x1="174" y1="40" x2="215" y2="53" stroke="#6fc3ff" stroke-width="2" stroke-dasharray="5 4"/>
+              <line data-line="bf" x1="386" y1="40" x2="345" y2="53" stroke="#ffc857" stroke-width="2"/>
+              <line data-line="bb" x1="410" y1="40" x2="355" y2="53" stroke="#ffc857" stroke-width="2" stroke-dasharray="5 4"/>
+              <g data-part="module"><rect class="dg-shape" x="-75" y="-17" width="150" height="34" rx="3"/></g>
+              <text data-part="note" x="280" y="292" font-size="19" text-anchor="middle">Shaft A pays out faster</text>
+            </svg>
+            <div class="pj-controls">
+              <div class="pj-choice" role="group" aria-label="Before or after the changes">
+                <button type="button" class="pj-btn" data-value="before" aria-pressed="true">Before</button>
+                <button type="button" class="pj-btn" data-value="after" aria-pressed="false">After</button>
+              </div>
+            </div>
+            <p class="pj-readout" aria-live="polite" data-out="mode"></p>
+            <div class="pj-anim-bar">
+              <figcaption class="pj-caption">Simplified diagram, tilt exaggerated. Solid lines are the front lines; dashed lines are the back lines.</figcaption>
+              <button type="button" class="pj-btn pj-pause" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i> Pause</button>
+            </div>
+          </figure>
+
+          <p><span class="pj-label-est">Example</span><br>A 5% speed difference over 8 ft leaves one edge 4.8 in lower.</p>
+          <p>Both motors got the same command, but nothing measured how far each shaft had turned. Small speed differences added up.</p>
+          <p>The module also twisted while the boat was driving.</p>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <thead><tr><th scope="col">Change</th><th scope="col">What it does</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Slower motors</th><td>Gentler lowering, more time to react</td></tr>
+                <tr><th scope="row">Wider spools</th><td>Line has room to lie flat instead of piling on itself</td></tr>
+                <tr><th scope="row">Thicker line</th><td>Less likely to snag and wrap badly</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="pj-takeaway"><i class="bi bi-arrow-right-circle" aria-hidden="true"></i>These changes reduced the effect. They did not remove the mismatch between the shafts.</p>
+
+          <details class="pj-math">
+            <summary>See the math: it floats with about 3.6 times its weight in reserve <small>Estimate</small></summary>
+            <div class="pj-math-body">
+              <div class="pj-pair">
+                <figure class="pj-diagram" style="margin:0">
+                  <svg class="pj-svg" viewBox="0 0 300 290" role="img" aria-labelledby="fl-t fl-d">
+                    <title id="fl-t">Floating boat, front view</title>
+                    <desc id="fl-d">Front view of two hulls with the raised box. Weight W acts down at the center of gravity. Buoyancy B1 and B2 push up through each hull. The waterline is dashed.</desc>
+                    <defs>
+                      <marker id="ah-s4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#6fc3ff"/></marker>
+                      <marker id="ah-l4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker>
+                    </defs>
+                    <line class="dg-support" x1="10" y1="200" x2="290" y2="200" stroke-width="1.5" stroke-dasharray="6 5"/>
+                    <rect class="dg-shape" x="40" y="152" width="60" height="60" rx="6"/>
+                    <rect class="dg-shape" x="200" y="152" width="60" height="60" rx="6"/>
+                    <rect class="dg-shape" x="70" y="140" width="160" height="10"/>
+                    <line class="dg-outline" x1="120" y1="90" x2="120" y2="140" stroke-width="3"/>
+                    <line class="dg-outline" x1="180" y1="90" x2="180" y2="140" stroke-width="3"/>
+                    <rect class="dg-shape" x="100" y="50" width="100" height="40" rx="3"/>
+                    <circle cx="150" cy="120" r="5" fill="#ff7a7a"/>
+                    <text x="142" y="124" font-size="19" text-anchor="end">CG</text>
+                    <line class="dg-load" x1="150" y1="126" x2="150" y2="196" stroke-width="3" marker-end="url(#ah-l4)"/>
+                    <text class="t-load" x="158" y="190" font-size="19">W</text>
+                    <line class="dg-support" x1="70" y1="270" x2="70" y2="218" stroke-width="3" marker-end="url(#ah-s4)"/>
+                    <line class="dg-support" x1="230" y1="270" x2="230" y2="218" stroke-width="3" marker-end="url(#ah-s4)"/>
+                    <text class="t-support" x="80" y="262" font-size="19">B1</text>
+                    <text class="t-support" x="220" y="262" font-size="19" text-anchor="end">B2</text>
+                  </svg>
+                  <figcaption class="pj-caption" style="text-align:center">Simplified diagram, front view.</figcaption>
+                </figure>
+                <figure class="pj-diagram" style="margin:0">
+                  <svg class="pj-svg" viewBox="0 0 300 290" role="img" aria-labelledby="ft-t ft-d">
+                    <title id="ft-t">Boat tilted</title>
+                    <desc id="ft-d">The boat tips to the right. The lower hull sinks deeper, so its buoyancy grows and pushes the boat back upright, while the raised hull's buoyancy shrinks.</desc>
+                    <line class="dg-support" x1="10" y1="200" x2="290" y2="200" stroke-width="1.5" stroke-dasharray="6 5"/>
+                    <g transform="rotate(8 150 190)">
+                      <rect class="dg-shape" x="40" y="152" width="60" height="60" rx="6"/>
+                      <rect class="dg-shape" x="200" y="152" width="60" height="60" rx="6"/>
+                      <rect class="dg-shape" x="70" y="140" width="160" height="10"/>
+                      <line class="dg-outline" x1="120" y1="90" x2="120" y2="140" stroke-width="3"/>
+                      <line class="dg-outline" x1="180" y1="90" x2="180" y2="140" stroke-width="3"/>
+                      <rect class="dg-shape" x="100" y="50" width="100" height="40" rx="3"/>
+                      <circle cx="150" cy="120" r="5" fill="#ff7a7a"/>
+                    </g>
+                    <line class="dg-load" x1="160" y1="127" x2="160" y2="190" stroke-width="3" marker-end="url(#ah-l4)"/>
+                    <text class="t-load" x="168" y="186" font-size="19">W</text>
+                    <line class="dg-support" x1="68" y1="234" x2="68" y2="208" stroke-width="3" marker-end="url(#ah-s4)"/>
+                    <line class="dg-support" x1="226" y1="288" x2="226" y2="230" stroke-width="3" marker-end="url(#ah-s4)"/>
+                    <text class="t-support" x="78" y="232" font-size="19">B1</text>
+                    <text class="t-support" x="216" y="282" font-size="19" text-anchor="end">B2 grows</text>
+                  </svg>
+                  <figcaption class="pj-caption" style="text-align:center">Two wide-set hulls resist tipping, which made room to raise the box.</figcaption>
+                </figure>
+              </div>
+              <div class="pj-eq" aria-label="B1 plus B2 equals W. V equals W over rho g.">
+                <span><i>B</i><sub>1</sub> + <i>B</i><sub>2</sub> = <i>W</i></span>
+                <span style="margin-left:28px"><i>V</i> = <span class="pj-frac"><span><i>W</i></span><span><i>ρg</i></span></span></span>
+              </div>
+              <span class="pj-label-est">Estimate: hulls 36 × 7 × 6 in each; total weight about 15 lb (from memory); waterplane factor 0.7; hull shape factor 0.5</span>
+              <div class="pj-table-wrap">
+                <table class="pj-table">
+                  <thead><tr><th scope="col">Quantity</th><th scope="col">Estimate</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">Water displaced</th><td>0.24 ft³ (415 in³)</td></tr>
+                    <tr><th scope="row">Draft</th><td>about 1.2 in of the 6 in depth</td></tr>
+                    <tr><th scope="row">Maximum buoyancy</th><td>about 55 lb</td></tr>
+                    <tr><th scope="row">Reserve</th><td>about 3.6 times the weight</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
+
+          <details class="pj-math">
+            <summary>See the math: an adjustable back weight levels the module <small>Example</small></summary>
+            <div class="pj-math-body">
+              <p>The module had to be heavy enough to sink, but light enough not to pull the boat down. Picking up a heavy target tipped it forward.</p>
+              <figure class="pj-diagram" data-interactive="robot-balance">
+                <span class="pj-label-est">Simplified, example values</span>
+                <svg class="pj-svg" viewBox="0 0 480 270" role="img" aria-labelledby="bal-t bal-d">
+                  <title id="bal-t">Balancing the module</title>
+                  <desc id="bal-d">Side view of the module hanging from lines at its front and back corners. A target weight hangs at the front fork, a distance a from the center. Adjustable weights hang at the back, a distance b from the center. The slider moves the back weight; the module levels when the two moments match.</desc>
+                  <defs>
+                    <marker id="ah-l5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker>
+                  </defs>
+                  <line data-part="bal-lb" class="dg-support" x1="180" y1="30" x2="180" y2="120" stroke-width="2"/>
+                  <line data-part="bal-lf" class="dg-support" x1="300" y1="30" x2="300" y2="120" stroke-width="2"/>
+                  <text class="t-support" x="170" y="50" font-size="19" text-anchor="end">T</text>
+                  <text class="t-support" x="310" y="50" font-size="19">T</text>
+                  <g data-part="bal-module">
+                    <path class="dg-shape" d="M180 120 V180 H300 V120" style="fill:rgba(236,236,236,0.06)"/>
+                    <path class="dg-shape" d="M300 170 H360" style="fill:none"/>
+                    <line class="dg-load" x1="330" y1="170" x2="330" y2="236" stroke-width="3" marker-end="url(#ah-l5)"/>
+                    <text class="t-load" x="340" y="232" font-size="19">target</text>
+                    <g data-part="bal-weight">
+                      <line class="dg-outline" x1="180" y1="140" x2="150" y2="140" stroke-width="2"/>
+                      <line class="dg-load" x1="150" y1="140" x2="150" y2="206" stroke-width="3" marker-end="url(#ah-l5)"/>
+                      <text class="t-load" x="140" y="202" font-size="19" text-anchor="end">back weight</text>
+                    </g>
+                    <circle cx="240" cy="150" r="4" fill="#ececec"/>
+                  </g>
+                </svg>
+                <div class="pj-controls">
+                  <label>Back weight distance b: <input type="range" min="4" max="16" step="1" value="6" aria-label="Back weight distance in centimeters"></label>
+                </div>
+                <p class="pj-readout" aria-live="polite" data-out="balance"></p>
+                <figcaption class="pj-caption">Slide until the two moments match. Example: 2 N target at a = 10 cm.</figcaption>
+              </figure>
+              <div class="pj-eq" aria-label="W target times a equals W adjust times b">
+                <i>W</i><sub>target</sub> × <i>a</i> = <i>W</i><sub>adjust</sub> × <i>b</i>
+              </div>
+              <p>I used an add-on at the back where weight could be added or removed to find the balance point.</p>
+            </div>
+          </details>
+
+          <details class="pj-math">
+            <summary>See the math: boards moved the hull joints from peel to shear</summary>
+            <div class="pj-math-body">
+              <p>The hulls were too big to print in one piece. Early epoxy joints pried apart.</p>
+              <figure class="pj-diagram">
+                <svg class="pj-svg" viewBox="0 0 480 230" role="img" aria-labelledby="ps-t ps-d">
+                  <title id="ps-t">Peel versus shear</title>
+                  <desc id="ps-d">Left: peel. One plate is pulled up at one edge, so the load concentrates on the edge of the glue line. Right: shear. Two overlapping plates are pulled apart sideways, so the load spreads over the whole glued area.</desc>
+                  <defs><marker id="ah-l6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker></defs>
+                  <text x="115" y="26" font-size="19" text-anchor="middle">Peel</text>
+                  <rect class="dg-shape" x="20" y="150" width="190" height="20"/>
+                  <path class="dg-shape" d="M20 144 L150 144 L206 110 L212 120 L156 154 L20 154 Z" style="fill:rgba(236,236,236,0.2)"/>
+                  <line x1="20" y1="148" x2="150" y2="148" stroke="#ffc857" stroke-width="3"/>
+                  <circle cx="150" cy="148" r="7" fill="none" stroke="#ff7a7a" stroke-width="2"/>
+                  <line class="dg-load" x1="209" y1="112" x2="209" y2="56" stroke-width="3" marker-end="url(#ah-l6)"/>
+                  <text x="115" y="206" font-size="19" text-anchor="middle">load at one edge</text>
+                  <text x="365" y="26" font-size="19" text-anchor="middle">Shear</text>
+                  <rect class="dg-shape" x="270" y="104" width="140" height="20"/>
+                  <rect class="dg-shape" x="320" y="124" width="140" height="20" style="fill:rgba(236,236,236,0.2)"/>
+                  <line x1="320" y1="124" x2="410" y2="124" stroke="#ffc857" stroke-width="4"/>
+                  <line class="dg-load" x1="272" y1="80" x2="250" y2="80" stroke-width="3" marker-end="url(#ah-l6)"/>
+                  <line class="dg-load" x1="458" y1="168" x2="478" y2="168" stroke-width="3" marker-end="url(#ah-l6)"/>
+                  <text x="365" y="206" font-size="19" text-anchor="middle">spread over the area</text>
+                </svg>
+                <figcaption class="pj-caption" style="text-align:center">Simplified diagram. Yellow is the glue line.</figcaption>
+              </figure>
+              <p>We sanded each bonding surface, then glued wooden boards across the hull tops, above the waterline. That added bond area and moved the load toward shear.</p>
+            </div>
+          </details>
+
+          <details class="pj-math">
+            <summary>See the math: slotted motor mounts keep the belt tight</summary>
+            <div class="pj-math-body">
+              <figure class="pj-diagram">
+                <svg class="pj-svg" viewBox="0 0 480 250" role="img" aria-labelledby="bt-t bt-d">
+                  <title id="bt-t">Tensioning the belt</title>
+                  <desc id="bt-d">A motor plate with one fixed pivot screw and curved slots. The motor swings along the slots, away from the shaft pulley, pulling the belt tight, then the screws lock it.</desc>
+                  <defs><marker id="ah-o7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#7ddc9a"/></marker></defs>
+                  <rect class="dg-shape" x="30" y="90" width="180" height="140" rx="6"/>
+                  <circle cx="60" cy="200" r="8" fill="#1f1f1f" stroke="#ececec" stroke-width="2"/>
+                  <path d="M150 112 A100 100 0 0 1 172 182" fill="none" stroke="#ececec" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+                  <path d="M118 104 A110 110 0 0 1 150 128" fill="none" stroke="#ececec" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+                  <circle class="dg-shape" cx="130" cy="160" r="30"/>
+                  <circle class="dg-shape" cx="130" cy="160" r="10"/>
+                  <circle class="dg-shape" cx="420" cy="70" r="22"/>
+                  <line class="dg-outline" x1="128" y1="150" x2="418" y2="48" stroke-width="2.5"/>
+                  <line class="dg-outline" x1="134" y1="170" x2="424" y2="92" stroke-width="2.5"/>
+                  <path d="M112 196 A60 60 0 0 1 86 172" fill="none" stroke="#7ddc9a" stroke-width="2.5" marker-end="url(#ah-o7)"/>
+                  <text x="20" y="250" font-size="19" dy="-4">Fixed screw</text>
+                  <text x="220" y="210" font-size="19">Curved slots</text>
+                  <text x="420" y="120" font-size="19" text-anchor="middle">Pulley</text>
+                  <text x="300" y="150" font-size="19" text-anchor="middle">Belt</text>
+                  <text class="t-good" x="20" y="40" font-size="19">Swing to tighten, then lock</text>
+                </svg>
+                <figcaption class="pj-caption" style="text-align:center">Round holes fixed the motor in place. Slots let us pull the belt tight, then lock it.</figcaption>
+              </figure>
+            </div>
+          </details>
+        </div>
+
+        <!-- ===== 9. Prototypes and Iterations ===== -->
+        <div id="iterations" class="pj-col pj-section">
+          <h2>Prototypes and Iterations</h2>
+          <ol class="pj-timeline" aria-label="Project timeline">
+            <li><b>Sept 2</b>Brainstorm</li>
+            <li><b>Oct 24</b>First water test</li>
+            <li><b>Nov 14</b>Second water test; led to a pulley and box redesign</li>
+            <li><b>Nov 21</b>Final test</li>
+            <li><b>Dec 5</b>Demo</li>
+          </ol>
+          <div class="pj-split">
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/pw/boat.jpeg" alt="The finished boat floating in the pool during testing." loading="lazy" style="aspect-ratio:4/3;object-fit:cover">
+              <figcaption>Water testing in the pool.</figcaption>
+            </figure>
+            <p>We floated it for a long stretch, then shook it and listened for water.</p>
+          </div>
+          <div class="pj-table-wrap pj-iter">
+            <table class="pj-table">
+              <thead><tr><th scope="col">Problem</th><th scope="col">Cause</th><th scope="col">Change</th><th scope="col">Result</th></tr></thead>
+              <tbody>
+                <tr><td>Lines tangled</td><td>Uneven spool speed; module swinging</td><td>Wider spools, thicker line, slower motors</td><td>Lowered cleanly</td></tr>
+                <tr><td>Module sat too close to the boat</td><td>Electronics box too low</td><td>Raised the box higher above the hulls</td><td>Room for the module underneath</td></tr>
+                <tr><td>Module tilted</td><td>Weight off center</td><td>Adjustable hanging weight</td><td>Hung level</td></tr>
+                <tr><td>Hull seams opened</td><td>Poor grip, peel load</td><td>Sanded, epoxied, added boards</td><td>Held</td></tr>
+                <tr><td>Belt slipped</td><td>Fixed motor position</td><td>Slotted mount</td><td>Tight belt</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== 10. Takeaways ===== -->
+        <div id="takeaways" class="pj-col pj-section">
+          <h2>Takeaways</h2>
+          <div class="pj-summary">
+            <i class="bi bi-check2-square" aria-hidden="true"></i>
+            <p>Both motors got the same command, but nothing measured how far each shaft had turned. Small speed differences added up.</p>
+          </div>
+          <div class="pj-change">
+            <h3>What I'd change</h3>
+            <ul>
+              <li>Link both shafts to one motor with a belt so they cannot drift apart, or add an encoder to each shaft.</li>
+              <li>Weigh the hulls before and after soaking to measure leaks.</li>
+              <li>Lower the battery to bring down the center of gravity.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== 11. More photos ===== -->
+        <div id="photos" class="pj-col pj-section">
+          <h2>More Photos</h2>
+          <div class="pj-grid">
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/pw/boat.jpeg" class="glightbox" data-gallery="robot" data-title="The boat in the pool.">
+                <img src="assets/img/portfolio/pw/boat.jpeg" alt="The catamaran in the pool." loading="lazy">
+              </a>
+              <figcaption>The boat in the pool.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/pw/assembly.PNG" class="glightbox" data-gallery="robot" data-title="CAD assembly.">
+                <img src="assets/img/portfolio/pw/assembly.PNG" alt="CAD assembly of the hulls, frame and electronics box." loading="lazy">
+              </a>
+              <figcaption>CAD assembly.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/pw/electronics.jpeg" class="glightbox" data-gallery="robot" data-title="The electronics box from above.">
+                <img src="assets/img/portfolio/pw/electronics.jpeg" alt="Top view of the electronics box, wiring and spools." loading="lazy">
+              </a>
+              <figcaption>The electronics box from above.</figcaption>
+            </figure>
+          </div>
         </div>
 
       </div>
-
-    </section><!-- /Portfolio Details Section -->
+    </section>
 
   </main>
 
@@ -208,7 +807,6 @@
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you've purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
         Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
     </div>
@@ -235,6 +833,9 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <!-- Project page components -->
+  <script src="assets/js/project.js"></script>
+  <script src="assets/js/anim-robot.js"></script>
 
 </body>
 
