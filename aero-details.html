@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Project Details</title>
-  <meta name="description" content="">
+  <title>Duke Rocketry | Abby Mirsky</title>
+  <meta name="description" content="About a month on Duke AERO's solid propulsion team, helping modify a high-power rocket's forward closure for CNC machining.">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -26,14 +26,8 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: SnapFolio
-  * Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
-  * Updated: Jul 21 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!-- Project page components -->
+  <link href="assets/css/project.css" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
@@ -44,13 +38,13 @@
     <div class="header-container d-flex flex-column align-items-start">
       <nav id="navmenu" class="navmenu">
         <ul>
-            <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-            <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
-            <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Work Experience</a></li>
-            <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-            <li><a href="index.html#extracurriculars"><i class="bi bi-envelope navicon"></i> Extracurriculars</a></li>
-            <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-        </ul>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Work Experience</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="index.html#extracurriculars"><i class="bi bi-envelope navicon"></i> Extracurriculars</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+    </ul>
       </nav>
 
       <div class="social-links text-center">
@@ -71,121 +65,131 @@
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li class="current">Portfolio Details</li>
+            <li class="current">Duke Rocketry</li>
           </ol>
         </nav>
       </div>
     </div><!-- End Page Title -->
 
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
+    <section class="section pj-page">
+      <div class="container">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-<div class="row gy-4">
-
-  <!-- LEFT COLUMN — SLIDER -->
-  <div class="col-lg-8">
-    <div class="portfolio-details-slider swiper init-swiper">
-
-      <script type="application/json" class="swiper-config">
-        {
-          "loop": true,
-          "speed": 600,
-          "autoplay": {
-            "delay": 5000
-          },
-          "slidesPerView": "auto",
-          "pagination": {
-            "el": ".swiper-pagination",
-            "type": "bullets",
-            "clickable": true
-          }
-        }
-      </script>
-
-      <div class="swiper-wrapper align-items-center">
-
-
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/aero/forward closure.png" class="img-fluid" loading="lazy">
+        <!-- ===== 1. Banner, title, summary ===== -->
+        <div class="pj-wide pj-banner" style="background:#fff">
+          <img src="assets/img/portfolio/aero/forward closure.png" alt="Team FEA result of the forward closure: a round, layered part colored by stress, with load arrows on the bottom." style="object-fit:contain">
         </div>
-
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/aero/drawing.png" class="img-fluid" loading="lazy">
-        </div>
-
-        <div class="swiper-slide">
-          <img src="assets/img/portfolio/aero/FEA.png" class="img-fluid" loading="lazy">
-        </div>
-
-
-
-      </div>
-
-      <div class="swiper-pagination"></div>
-    </div>
-  </div> <!-- ✅ THIS closes the slider column correctly -->
-
-  <!-- RIGHT COLUMN — PROJECT INFO -->
-  <div class="col-lg-4">
-    <div class="portfolio-info" data-aos="fade-left" data-aos-delay="200">
-      <h3>Project Information</h3>
-      <ul>
-        <li><strong>Category</strong>: Robotics</li>
-        <li><strong>Project timeline</strong>: September-December 2025</li>
-      </ul>
-    </div>
-
-</div>
-
-          <div class="col-lg-12">
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-                <h2>Project Overview</h2>
-                <p>For this rocket competition, I'm collaborating on a specialized propulsion subteam to design and fabricate the solid rocket motor forward closure for a competition rocket targeting 30,000 ft apogee.</p>
-               
-                <p>My work on the team involves coordinating CAD modeling, FEA simulations, and machining operations to optimize structural integrity and component integration under high-pressure conditions. Furthermore, I'm supporting testing and design validation efforts to ensure reliable performance and safety of propulsion components.
-                </p>
-
-                
-
-                <div class="features mt-4">
-                <h3>Skills</h3>
-                <div class="row gy-3">
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
-                      <i class="bi bi-check-circle-fill"></i>
-                      <h4>Arduino Programming</h4>
-                      <p>C++ and Arduino configurations are used to integrate pressure transducers into the forward closure</p>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
-                      <i class="bi bi-shield-check"></i>
-                      <h4>CAD</h4>
-                      <p>Extensive use of SolidWorks and Onshape for designing and downloading parts as well as creating assemblies</p>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="600">
-                      <i class="bi bi-graph-up"></i>
-                      <h4>Integration</h4>
-                      <p>All our work overlaps with the other component teams on the project. Coordination and integration are essential.</p>
-                    </div>
-             
-                  </div>
-                </div>
-              </div>
-            </div>
+        <div class="pj-col">
+          <p class="pj-caption" style="text-align:center">Team FEA of the forward closure.</p>
+          <h1 class="pj-title">Duke Rocketry</h1>
+          <div class="pj-summary">
+            <i class="bi bi-lightbulb" aria-hidden="true"></i>
+            <p>I spent about a month on Duke AERO's solid propulsion team, helping modify the forward closure for a high-power rocket.</p>
           </div>
 
+          <ul class="pj-snapshot" aria-label="Project snapshot">
+            <li><span class="pj-k">Category</span><span class="pj-v">Rocketry</span></li>
+            <li><span class="pj-k">Team</span><span class="pj-v">Duke AERO, solid propulsion</span></li>
+            <li><span class="pj-k">Timeline</span><span class="pj-v">Fall 2025 (about one month)</span></li>
+            <li><span class="pj-k">Part</span><span class="pj-v">Forward closure</span></li>
+          </ul>
+        </div>
+
+        <nav class="pj-menu" aria-label="On this page">
+          <ul>
+            <li><a href="#problem">My part</a></li>
+            <li><a href="#how">Machinability</a></li>
+            <li><a href="#iterations">FEA</a></li>
+            <li><a href="#photos">Photos</a></li>
+          </ul>
+        </nav>
+
+        <!-- ===== 3. My part ===== -->
+        <div id="problem" class="pj-col pj-section">
+          <h2>My Part</h2>
+          <div class="pj-split">
+            <p>I added a hole and rounded the corners of a square pocket so it could be CNC machined. I also learned the basics of FEA.</p>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/aero/drawing.png" alt="Engineering drawing of the forward closure with section views and dimensions." loading="lazy" style="background:#fff">
+              <figcaption>Forward closure drawing.</figcaption>
+            </figure>
+          </div>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <tbody>
+                <tr><th scope="row">Team</th><td>Duke AERO solid propulsion team</td></tr>
+                <tr><th scope="row">Part</th><td>Forward closure for a high-power rocket</td></tr>
+                <tr><th scope="row">Changes</th><td>Added a hole; rounded the corners of a square pocket</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== 6. Machinability ===== -->
+        <div id="how" class="pj-col pj-section">
+          <h2>Why Round the Corners?</h2>
+          <figure class="pj-diagram">
+            <svg class="pj-svg" viewBox="0 0 480 260" role="img" aria-labelledby="mill-t mill-d">
+              <title id="mill-t">Square versus rounded pocket corner</title>
+              <desc id="mill-d">Top view of a pocket corner. Left: a sharp square corner, which a round end mill cannot reach; a small uncut sliver is left in the corner. Right: a rounded corner that matches the cutter's radius, which the end mill can cut.</desc>
+              <text x="120" y="28" font-size="19" text-anchor="middle">Square corner</text>
+              <path d="M30 60 H200 V230" fill="none" stroke="#ececec" stroke-width="3"/>
+              <path d="M200 60 L200 96 A36 36 0 0 0 164 60 Z" fill="#ff7a7a" opacity="0.85"/>
+              <circle cx="164" cy="96" r="36" fill="rgba(111,195,255,0.2)" stroke="#6fc3ff" stroke-width="2"/>
+              <circle cx="164" cy="96" r="3" fill="#6fc3ff"/>
+              <text class="t-load" x="120" y="206" font-size="19" text-anchor="middle">uncut corner</text>
+              <text x="360" y="28" font-size="19" text-anchor="middle">Rounded corner</text>
+              <path d="M270 60 H404 A36 36 0 0 1 440 96 V230" fill="none" stroke="#ececec" stroke-width="3"/>
+              <circle cx="404" cy="96" r="36" fill="rgba(111,195,255,0.2)" stroke="#6fc3ff" stroke-width="2"/>
+              <circle cx="404" cy="96" r="3" fill="#6fc3ff"/>
+              <text class="t-good" x="360" y="206" font-size="19" text-anchor="middle">cutter fits</text>
+              <text class="t-support" x="360" y="248" font-size="19" text-anchor="middle">blue circle: end mill</text>
+            </svg>
+            <figcaption class="pj-caption" style="text-align:center">Simplified diagram, top view. A spinning cutter always leaves a radius.</figcaption>
+          </figure>
+        </div>
+
+        <!-- ===== 9. FEA ===== -->
+        <div id="iterations" class="pj-col pj-section">
+          <h2>FEA</h2>
+          <div class="pj-pair">
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/aero/FEA.png" alt="Team FEA of the forward closure, colored from blue to red by stress, with load arrows underneath." loading="lazy" style="background:#fff">
+              <figcaption>Team FEA of the forward closure.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <img src="assets/img/portfolio/aero/forward closure.png" alt="A second team FEA view of the forward closure, mostly red and orange." loading="lazy" style="background:#fff">
+              <figcaption>Team FEA of the forward closure.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- ===== 11. More photos ===== -->
+        <div id="photos" class="pj-col pj-section">
+          <h2>More Photos</h2>
+          <div class="pj-grid">
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/aero/drawing.png" class="glightbox" data-gallery="aero" data-title="Forward closure drawing.">
+                <img src="assets/img/portfolio/aero/drawing.png" alt="Forward closure engineering drawing." loading="lazy" style="background:#fff;object-fit:contain">
+              </a>
+              <figcaption>Forward closure drawing.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/aero/FEA.png" class="glightbox" data-gallery="aero" data-title="Team FEA of the forward closure.">
+                <img src="assets/img/portfolio/aero/FEA.png" alt="Team FEA of the forward closure." loading="lazy" style="background:#fff;object-fit:contain">
+              </a>
+              <figcaption>Team FEA of the forward closure.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/aero/forward closure.png" class="glightbox" data-gallery="aero" data-title="Team FEA of the forward closure.">
+                <img src="assets/img/portfolio/aero/forward closure.png" alt="Second team FEA view of the forward closure." loading="lazy" style="background:#fff;object-fit:contain">
+              </a>
+              <figcaption>Team FEA of the forward closure.</figcaption>
+            </figure>
+          </div>
         </div>
 
       </div>
-
-    </section><!-- /Portfolio Details Section -->
+    </section>
 
   </main>
 
@@ -199,7 +203,6 @@
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you've purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
         Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
     </div>
@@ -226,6 +229,9 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <!-- Project page components -->
+  <script src="assets/js/project.js"></script>
+
 
 </body>
 
