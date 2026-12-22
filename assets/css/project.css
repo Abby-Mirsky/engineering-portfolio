@@ -1181,15 +1181,3 @@
   color: var(--pj-muted);
   margin: 0 0 10px;
 }
-
-/* Portfolio cards: always show the title and category, not only on hover */
-.portfolio .portfolio-wrap .portfolio-info,
-.portfolio .portfolio-wrap .portfolio-info .content {
-  opacity: 1;
-  transform: none;
-}
-
-.portfolio .portfolio-wrap .portfolio-info {
-  padding: 60px 25px 22px;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.55) 55%, rgba(0, 0, 0, 0) 100%);
-}
