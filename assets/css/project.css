@@ -1032,3 +1032,135 @@
   color: var(--pj-muted);
   margin-top: 2px;
 }
+
+/* Relevant Coursework section */
+.cw-card {
+  height: 100%;
+  background: var(--pj-card);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  padding: 22px 20px;
+  transition: transform 0.3s;
+}
+
+.cw-card:hover {
+  transform: translateY(-5px);
+}
+
+.cw-icon {
+  font-size: 26px;
+  line-height: 1;
+  color: var(--accent-color);
+}
+
+.cw-card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 12px 0 14px;
+}
+
+.cw-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.cw-tags li {
+  font-size: 14px;
+  line-height: 1.35;
+  padding: 5px 12px;
+  border-radius: 14px;
+  background: var(--pj-card-2);
+  border: 1px solid var(--pj-line);
+  color: var(--default-color);
+}
+
+.cw-tags li.cw-upcoming {
+  background: transparent;
+  border: 1px dashed var(--pj-muted);
+  color: var(--pj-muted);
+}
+
+.cw-tags li small {
+  display: block;
+  margin-top: 1px;
+  font-family: var(--nav-font);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.cw-subhead {
+  font-family: var(--nav-font);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pj-muted);
+  text-align: center;
+  margin: 40px 0 16px;
+}
+
+.cw-proj {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+  padding: 12px;
+  background: var(--pj-card);
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  color: var(--default-color);
+  transition: transform 0.3s;
+}
+
+.cw-proj:hover,
+.cw-proj:focus-visible {
+  color: var(--default-color);
+  transform: translateY(-5px);
+}
+
+.cw-proj img {
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cw-proj-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cw-course {
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--pj-muted);
+}
+
+.cw-name {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 2px;
+}
+
+.cw-arrow {
+  font-size: 20px;
+  color: var(--pj-muted);
+  transition: transform 0.3s, color 0.3s;
+}
+
+.cw-proj:hover .cw-arrow,
+.cw-proj:focus-visible .cw-arrow {
+  color: var(--default-color);
+  transform: translateX(3px);
+}
