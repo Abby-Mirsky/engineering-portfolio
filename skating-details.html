@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Figure Skating | Abby Mirsky</title>
+  <title>Competitive Figure Skating | Abby Mirsky</title>
   <meta name="description" content="US Figure Skating gold medalist and 2018 US Nationals champion in solo dance.">
   <meta name="keywords" content="">
 
@@ -26,14 +26,8 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: SnapFolio
-  * Template URL: https://bootstrapmade.com/snapfolio-bootstrap-portfolio-template/
-  * Updated: Jul 21 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!-- Project page components -->
+  <link href="assets/css/project.css" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
@@ -44,13 +38,13 @@
     <div class="header-container d-flex flex-column align-items-start">
       <nav id="navmenu" class="navmenu">
         <ul>
-            <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-            <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
-            <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-            <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Work Experience</a></li>
-            <li><a href="index.html#extracurriculars"><i class="bi bi-envelope navicon"></i> Extracurriculars</a></li>
-            <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-         </ul>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Work Experience</a></li>
+        <li><a href="index.html#extracurriculars"><i class="bi bi-star navicon"></i> Extracurriculars</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+    </ul>
       </nav>
 
       <div class="social-links text-center">
@@ -61,120 +55,83 @@
 
   </header>
 
+
   <main class="main">
 
     <!-- Page Title -->
     <div class="page-title dark-background">
       <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">Portfolio Details</h1>
+        <h1 class="mb-2 mb-lg-0">Competitive Figure Skating</h1>
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li class="current">Portfolio Details</li>
+            <li class="current">Competitive Figure Skating</li>
           </ol>
         </nav>
       </div>
     </div><!-- End Page Title -->
 
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section">
+    <section class="section pj-page">
+      <div class="container">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-<div class="row gy-4">
-
-  <!-- LEFT COLUMN — SLIDER -->
-  <div class="col-lg-8">
-    <div class="portfolio-details-slider swiper init-swiper">
-
-      <script type="application/json" class="swiper-config">
-        {
-          "loop": true,
-          "speed": 600,
-          "autoplay": {
-            "delay": 5000
-          },
-          "slidesPerView": "auto",
-          "pagination": {
-            "el": ".swiper-pagination",
-            "type": "bullets",
-            "clickable": true
-          }
-        }
-      </script>
-
-      <div class="swiper-wrapper align-items-center">
-
-        <div class="swiper-slide">
-          <img alt="Abby skating a spiral in a black dress" src="assets/img/portfolio/skating/1.jpg" class="img-fluid" loading="lazy">
+        <div class="pj-col">
+          <h1 class="pj-title">Competitive Figure Skating</h1>
+          <figure class="pj-fig">
+            <img src="assets/img/portfolio/skating/skating.JPG" alt="Abby figure skating in a navy dress" style="aspect-ratio:4/3;object-fit:cover;object-position:50% 25%">
+            <figcaption style="text-align:center">National Solo Dance.</figcaption>
+          </figure>
         </div>
 
-        <div class="swiper-slide">
-          <img alt="Abby skating in a navy dress" src="assets/img/portfolio/skating/2.jpg" class="img-fluid" loading="lazy">
+        <div id="achievements" class="pj-col pj-section">
+          <h2>Achievements</h2>
+          <ul class="pj-list">
+            <li>US Figure Skating Gold Medalist<span>Passed all skating proficiency tests through the elite level</span></li>
+            <li>2018 US Nationals Champion</li>
+            <li>5-time US National Medalist</li>
+            <li>6-time US National Qualifier</li>
+          </ul>
         </div>
 
-        <div class="swiper-slide">
-          <img alt="Abby skating in a red dress" src="assets/img/portfolio/skating/3.jpg" class="img-fluid" loading="lazy">
-        </div>
-
-        <div class="swiper-slide">
-          <img alt="Abby skating in a navy dress, arms out" src="assets/img/portfolio/skating/4.jpg" class="img-fluid" loading="lazy">
-        </div>
-      </div>
-
-      <div class="swiper-pagination"></div>
-    </div>
-  </div> <!-- ✅ THIS closes the slider column correctly -->
-
-  <!-- RIGHT COLUMN — PROJECT INFO -->
-  <div class="col-lg-4">
-    <div class="portfolio-info" data-aos="fade-left" data-aos-delay="200">
-      <h3>Project Information</h3>
-      <ul>
-        <li><strong>Category</strong>: Skating</li>
-        <li><strong>Associated with</strong>: National Solo Dance</li>
-      </ul>
-    </div>
-
-</div>
-
-          <div class="col-lg-12">
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-                <div style="margin-top: 20px;">
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/poG9419ujwU?si=qNQG0XWF0nFt77I3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
-                <div class="features mt-4">
-                <h3>Awards</h3>
-                <div class="row gy-3">
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="400">
-                      <i class="bi bi-check-circle-fill"></i>
-                      <h4>US Figure Skating Gold Medalist</h4>
-                      <p>Passed all skating proficiency tests through the elite level</p>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="feature-item" data-aos="fade-up" data-aos-delay="500">
-                      <i class="bi bi-shield-check"></i>
-                      <h4>Nationals</h4>
-                      <p>2018 US Nationals Champion</p>
-                      <p></p>
-                      <p>5-time US National Medalist</p>
-                      <p></p>
-                      <p>6-time US National Qualifier</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <div id="video" class="pj-col pj-section">
+          <h2>Nationals</h2>
+          <div class="pj-video">
+            <iframe src="https://www.youtube.com/embed/poG9419ujwU?si=qNQG0XWF0nFt77I3" title="Nationals skating video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
           </div>
+          <p class="pj-caption">My Nationals program.</p>
+        </div>
 
+        <div id="photos" class="pj-col pj-section">
+          <h2>Photos</h2>
+          <div class="pj-grid">
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/skating/1.jpg" class="glightbox" data-gallery="skating" data-title="A spiral in a black dress.">
+                <img src="assets/img/portfolio/skating/1.jpg" alt="Abby skating a spiral in a black dress" loading="lazy">
+              </a>
+              <figcaption>A spiral.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/skating/2.jpg" class="glightbox" data-gallery="skating" data-title="Skating in a navy dress.">
+                <img src="assets/img/portfolio/skating/2.jpg" alt="Abby skating in a navy dress" loading="lazy">
+              </a>
+              <figcaption>In a navy dress.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/skating/3.jpg" class="glightbox" data-gallery="skating" data-title="Skating in a red dress.">
+                <img src="assets/img/portfolio/skating/3.jpg" alt="Abby skating in a red dress" loading="lazy">
+              </a>
+              <figcaption>In a red dress.</figcaption>
+            </figure>
+            <figure class="pj-fig">
+              <a href="assets/img/portfolio/skating/4.jpg" class="glightbox" data-gallery="skating" data-title="Arms out on the ice.">
+                <img src="assets/img/portfolio/skating/4.jpg" alt="Abby skating in a navy dress, arms out" loading="lazy">
+              </a>
+              <figcaption>Arms out on the ice.</figcaption>
+            </figure>
+          </div>
         </div>
 
       </div>
-
-    </section><!-- /Portfolio Details Section -->
+    </section>
 
   </main>
 
@@ -188,7 +145,6 @@
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you've purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
         Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
       </div>
     </div>
@@ -215,6 +171,9 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <!-- Project page components -->
+  <script src="assets/js/project.js"></script>
+
 
 </body>
 
