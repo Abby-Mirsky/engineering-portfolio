@@ -84,7 +84,7 @@
           <h1 class="pj-title">Greenland Ice Sheet Fieldwork</h1>
           <div class="pj-summary">
             <i class="bi bi-lightbulb" aria-hidden="true"></i>
-            <p>Fieldwork on the Greenland ice sheet with the Ryan Lab, measuring the melt that drives meltwater runoff.</p>
+            <p>On the Greenland ice sheet with the Ryan Lab, field-testing drones and rovers and measuring the melt that drives runoff.</p>
           </div>
 
           <ul class="pj-snapshot" aria-label="Project snapshot">
@@ -99,8 +99,8 @@
         <nav class="pj-menu" aria-label="On this page">
           <ul>
             <li><a href="#problem">Goal</a></li>
+            <li><a href="#failures">Failure analysis</a></li>
             <li><a href="#how">What I measured</a></li>
-            <li><a href="#iterations">What's next</a></li>
             <li><a href="#photos">Photos</a></li>
           </ul>
         </nav>
@@ -120,9 +120,83 @@
               <tbody>
                 <tr><th scope="row">Camp</th><td>Tent camp on the tundra, just outside the ice sheet margin</td></tr>
                 <tr><th scope="row">Conditions</th><td>Variable weather; shifting ice and meltwater features</td></tr>
-                <tr><th scope="row">My part</th><td>Field data collection</td></tr>
+                <tr><th scope="row">My part</th><td>Field-testing the robots and collecting field data</td></tr>
               </tbody>
             </table>
+          </div>
+
+          <h3>What the drones are built to do</h3>
+          <div class="pj-table-wrap">
+            <table class="pj-table">
+              <thead><tr><th scope="col">Robot</th><th scope="col">Job</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Scout drone (1)</th><td>Maps the ice with lidar, measures albedo, finds sites for the rovers, carries the drill and flies ice cores back</td></tr>
+                <tr><th scope="row">Rover drones (4)</th><td>Fly and drive to a site, then join with the scout to add weight for coring</td></tr>
+                <tr><th scope="row">Dock (concept)</th><td>Home base where cores are kept frozen for lab analysis</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ===== Field failure analysis ===== -->
+        <div id="failures" class="pj-section">
+          <div class="pj-col">
+            <h2>Field Failure Analysis</h2>
+            <div class="pj-split">
+              <p>Cold, wind and ice each broke something different. Here is what I saw in the field and how I'd fix it.</p>
+              <figure class="pj-fig">
+                <img src="assets/img/portfolio/greenland/2 (2).jpg" alt="A team member kneeling on the ice beside a drone while another holds a clipboard." loading="lazy">
+                <figcaption>Field-testing the prototype drone.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="pj-wide">
+            <div class="pj-table-wrap pj-fail-wrap">
+              <table class="pj-table pj-fail">
+                <thead><tr><th scope="col">What I saw</th><th scope="col">Likely cause</th><th scope="col">Recommended fix</th><th scope="col">Materials and methods</th></tr></thead>
+                <tbody>
+                <tr>
+                  <th scope="row" data-label="What I saw">Drones shut down at takeoff or in gusts</th>
+                  <td data-label="Likely cause">Cold raises battery resistance, so voltage drops when the motors pull high current</td>
+                  <td data-label="Recommended fix">Pre-warm batteries (done on site); insulate the battery bay and reuse heat from the electronics</td>
+                  <td data-label="Materials and methods">Closed-cell foam or aerogel insulation; aluminum heat spreader with thermal pads; vents for warm days.<span class="pj-test"><strong>Test:</strong> Discharge at flight current in a cold chamber</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="What I saw">Scout drifted and flew lopsided in wind</th>
+                  <td data-label="Likely cause">Not enough spare thrust to correct for gusts</td>
+                  <td data-label="Recommended fix">Higher thrust margin</td>
+                  <td data-label="Materials and methods">Larger props or stronger motors, aiming above 2:1 thrust-to-weight.<span class="pj-test"><strong>Test:</strong> Thrust stand, then a fan or wind tunnel</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="What I saw">Drone tipped on landing and broke a propeller</th>
+                  <td data-label="Likely cause">Hard landings on gear that was too narrow and stiff</td>
+                  <td data-label="Recommended fix">Wider, flexible landing gear that breaks before anything else; prop guards</td>
+                  <td data-label="Materials and methods">Nylon or polycarbonate legs, cold-rated TPU feet, replaceable nylon shear pins.<span class="pj-test"><strong>Test:</strong> Cold drop tests</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="What I saw">Rover tracks slipped</th>
+                  <td data-label="Likely cause">Very little friction on ice</td>
+                  <td data-label="Recommended fix">Wider tracks with small, sharp studs</td>
+                  <td data-label="Materials and methods">Carbide-tipped studs; silicone or other cold-rated rubber.<span class="pj-test"><strong>Test:</strong> Pull force and slope tests on ice</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="What I saw">Track links cracked and tracks came off</th>
+                  <td data-label="Likely cause">Plastic links turned brittle and may have tightened around the metal pins; ice packing is another suspect</td>
+                  <td data-label="Recommended fix">Size pin clearance for the coldest temperature; use tougher links and wheels that shed ice</td>
+                  <td data-label="Materials and methods">UHMW polyethylene or aluminum links; open-tooth drive wheels.<span class="pj-test"><strong>Test:</strong> Cold chamber, with and without packed snow</span></td>
+                </tr>
+                <tr>
+                  <th scope="row" data-label="What I saw">Combined drones were too light to core</th>
+                  <td data-label="Likely cause">Not enough downward force on the drill</td>
+                  <td data-label="Recommended fix">Anchor to the ice instead of relying on weight</td>
+                  <td data-label="Materials and methods">Ice-screw anchors; sharp rotating core cutter.<span class="pj-test"><strong>Test:</strong> Measure drilling force in lab ice</span></td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="pj-col">
+            <p class="pj-next">Next step: reproduce each failure in a cold chamber before changing the design, so every fix targets a proven cause.</p>
           </div>
         </div>
 
@@ -182,18 +256,6 @@
             </svg>
             <figcaption class="pj-caption" style="text-align:center">Simplified diagram. The stake stays put; the surface melts down around it.</figcaption>
           </figure>
-        </div>
-
-        <!-- ===== 9. What's next ===== -->
-        <div id="iterations" class="pj-col pj-section">
-          <h2>What's Next</h2>
-          <div class="pj-split pj-split--reverse">
-            <p>We also field-tested a prototype robotic monitoring system on the ice. I haven't yet worked hands-on with the drone hardware, but I'm joining the drone redesign team to help address the issues we saw.</p>
-            <figure class="pj-fig">
-              <img src="assets/img/portfolio/greenland/2 (2).jpg" alt="A team member kneeling on the ice beside a drone while another holds a clipboard." loading="lazy">
-              <figcaption>Field-testing the prototype drone.</figcaption>
-            </figure>
-          </div>
         </div>
 
         <!-- ===== 11. More photos ===== -->
