@@ -1164,3 +1164,32 @@
   color: var(--default-color);
   transform: translateX(3px);
 }
+
+/* Skills tags at the bottom of About */
+.skills-row {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--pj-line);
+}
+
+.skills-row h3 {
+  font-family: var(--nav-font);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pj-muted);
+  margin: 0 0 10px;
+}
+
+/* Portfolio cards: always show the title and category, not only on hover */
+.portfolio .portfolio-wrap .portfolio-info,
+.portfolio .portfolio-wrap .portfolio-info .content {
+  opacity: 1;
+  transform: none;
+}
+
+.portfolio .portfolio-wrap .portfolio-info {
+  padding: 60px 25px 22px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.55) 55%, rgba(0, 0, 0, 0) 100%);
+}
