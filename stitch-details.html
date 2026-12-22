@@ -320,6 +320,36 @@
           <h2>Design Decisions</h2>
 
           <div class="pj-decision">
+            <h3>How to enclose it?</h3>
+            <p>The enclosure is also the character, so it had to look like Stitch and fit the hardware.</p>
+            <div class="pj-table-wrap">
+              <table class="pj-table">
+                <thead><tr><th scope="col">Need</th><th scope="col">Design choice</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Hold the neck servos</th><td>Printed parts designed around an off-the-shelf pan-tilt bracket</td></tr>
+                  <tr><th scope="row">Keep the load on the servos low</th><td>Head centered over the neck</td></tr>
+                  <tr><th scope="row">Fit the arm</th><td>Shoulder servo in the body, small wrist servo inside the arm</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="pj-why"><b>Tradeoff:</b> PLA printed well but warped in the heat during shipping.</p>
+            <div class="pj-nextbox">
+              <h4><i class="bi bi-arrow-repeat" aria-hidden="true"></i> Next iteration</h4>
+              <div class="pj-table-wrap">
+                <table class="pj-table">
+                  <thead><tr><th scope="col">Change</th><th scope="col">Why</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">PETG or ASA shell</th><td>Handles more heat than PLA</td></tr>
+                    <tr><th scope="row">Print splits planned in CAD, with alignment pins</th><td>Easier to print and line up</td></tr>
+                    <tr><th scope="row">Screws into heat-set inserts</th><td>Opens and closes repeatedly without wearing out the plastic</td></tr>
+                    <tr><th scope="row">Vents near the Raspberry Pi</th><td>Lets heat escape</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="pj-decision">
             <h3>Which brain?</h3>
             <div class="pj-table-wrap">
               <table class="pj-table">
@@ -542,9 +572,7 @@
           <div class="pj-change">
             <h3>What I'd change</h3>
             <ul>
-              <li>Print the parts in PETG or ASA.</li>
               <li>Use a larger servo supply.</li>
-              <li>Plan the print splits in CAD from the start.</li>
               <li>Ship it in a foam insert.</li>
             </ul>
           </div>
