@@ -1319,3 +1319,223 @@
     width: 46%;
   }
 }
+
+/* =========================================================
+   Phone-only improvements. Everything below applies under 768px;
+   the desktop layout is unchanged.
+   ========================================================= */
+@media (max-width: 767px) {
+
+  /* Project cards: title strip below the photo, whole card taps through */
+  .portfolio .portfolio-wrap {
+    background: var(--pj-card);
+  }
+
+  .portfolio .portfolio-wrap:hover {
+    transform: none;
+  }
+
+  .portfolio .portfolio-wrap img,
+  .portfolio .portfolio-wrap:hover img,
+  .portfolio .portfolio-wrap:hover .hs-collage img {
+    height: 240px;
+    transform: none;
+  }
+
+  .portfolio .portfolio-wrap .hs-collage {
+    height: 240px;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    overflow: hidden;
+  }
+
+  .portfolio .portfolio-wrap .hs-collage img {
+    height: 100%;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info,
+  .portfolio .portfolio-wrap:hover .portfolio-info {
+    position: static;
+    opacity: 1;
+    transform: none;
+    background: var(--pj-card);
+    padding: 12px 16px 14px;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info .content,
+  .portfolio .portfolio-wrap:hover .portfolio-info .content {
+    transform: none;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 12px;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info .category {
+    grid-column: 1;
+    font-size: 12px;
+    margin-bottom: 2px;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info h4 {
+    grid-column: 1;
+    font-size: 18px;
+    margin: 0;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info .portfolio-links {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info .portfolio-links a.glightbox {
+    display: none;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info .portfolio-links a {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+  }
+
+  .portfolio .portfolio-wrap .portfolio-info .portfolio-links a:hover {
+    transform: none;
+  }
+
+  /* the arrow link stretches over the whole card */
+  .portfolio .portfolio-wrap .portfolio-info .portfolio-links a[title="More Details"]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+  }
+
+  /* Section titles: no decorative side lines */
+  .section-title h2:before,
+  .section-title h2:after {
+    display: none;
+  }
+
+  /* Banner pairs stack, so captions say top and bottom */
+  .pj-banner-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .pj-caption.pj-cap-desk {
+    display: none;
+  }
+
+  /* Wide tables become stacked, labeled cards */
+  .pj-table-wrap.pj-stack-wrap {
+    border: 0;
+    overflow: visible;
+    background: transparent;
+  }
+
+  .pj-table.pj-stack {
+    min-width: 0 !important;
+  }
+
+  .pj-stack thead {
+    display: none;
+  }
+
+  .pj-stack,
+  .pj-stack tbody,
+  .pj-stack tr,
+  .pj-stack th,
+  .pj-stack td {
+    display: block;
+    width: 100% !important;
+  }
+
+  .pj-stack tr {
+    border: 1px solid var(--pj-line);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 12px;
+  }
+
+  .pj-decision .pj-stack tr {
+    background: var(--background-color);
+  }
+
+  .pj-stack th,
+  .pj-stack td,
+  .pj-stack tr:last-child th,
+  .pj-stack tr:last-child td {
+    border-bottom: 1px solid var(--pj-line);
+    text-align: left;
+  }
+
+  .pj-table.pj-stack .pj-num {
+    text-align: left;
+  }
+
+  .pj-stack tr > :last-child,
+  .pj-stack tr:last-child > :last-child {
+    border-bottom: 0;
+  }
+
+  .pj-stack tr > :first-child {
+    font-weight: 700;
+    color: var(--default-color);
+    background: var(--pj-card);
+  }
+
+  .pj-stack th::before,
+  .pj-stack td::before {
+    content: attr(data-label);
+    display: block;
+    font-family: var(--nav-font);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--pj-muted);
+    margin-bottom: 2px;
+  }
+
+  /* Number table that was just too wide: tighter cells so it fits */
+  .pj-tight th,
+  .pj-tight td {
+    padding: 8px 8px;
+    font-size: 14px;
+  }
+
+  /* Robot tangling animation: shaft labels above the spools, clear of the lines */
+  [data-anim="robot-tangle"] text[x="132"],
+  [data-anim="robot-tangle"] text[x="428"] {
+    text-anchor: middle;
+  }
+
+  [data-anim="robot-tangle"] text[x="132"] {
+    transform: translate(30px, -30px);
+  }
+
+  [data-anim="robot-tangle"] text[x="428"] {
+    transform: translate(-30px, -30px);
+  }
+
+  /* More Photos: two per row */
+  .pj-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .pj-grid figcaption {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+
+  /* Bigger tap target for the Home link at the top of project pages */
+  .page-title .breadcrumbs ol {
+    align-items: center;
+  }
+
+  .page-title .breadcrumbs ol li a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-right: 6px;
+  }
+}
