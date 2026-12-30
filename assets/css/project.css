@@ -1540,15 +1540,16 @@
   }
 }
 
-/* Two videos side by side at equal height: a 16:9 video and a 9:16 Short */
-.pj-video-pair {
+/* Cover photo and a vertical Short side by side at equal height (4:3 photo, 9:16 video) */
+.pj-hero-pair {
   display: grid;
-  grid-template-columns: 3.16fr 1fr;
+  grid-template-columns: 2.37fr 1fr;
   gap: 14px;
   align-items: start;
+  margin-top: 8px;
 }
 
-.pj-video-pair .pj-video {
+.pj-hero-pair .pj-video {
   margin: 0;
 }
 
@@ -1557,16 +1558,16 @@
 }
 
 @media (max-width: 575px) {
-  .pj-video-pair {
+  .pj-hero-pair {
     grid-template-columns: 1fr;
   }
 
-  .pj-video-pair .pj-video--short {
-    width: min(100%, 240px);
+  .pj-hero-pair .pj-video--short {
+    width: min(100%, 260px);
     margin: 0 auto;
   }
 
-  .pj-video-pair figcaption {
+  .pj-hero-pair figcaption {
     text-align: center;
   }
 }
