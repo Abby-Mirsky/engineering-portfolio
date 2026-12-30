@@ -1916,3 +1916,48 @@
 @media (prefers-reduced-motion: reduce) {
   .adv-flags li { animation: none; }
 }
+
+/* Hero: quiet third link next to the two pill buttons */
+.hero .hero-actions .btn.btn-text {
+  border-color: transparent;
+  background: transparent;
+  color: var(--default-color);
+  padding-left: 2px;
+  padding-right: 2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+}
+
+.hero .hero-actions .btn.btn-text::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  bottom: 8px;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.hero .hero-actions .btn.btn-text i {
+  transition: transform 0.3s ease;
+}
+
+.hero .hero-actions .btn.btn-text:hover,
+.hero .hero-actions .btn.btn-text:focus-visible {
+  color: var(--accent-color);
+}
+
+.hero .hero-actions .btn.btn-text:hover::after,
+.hero .hero-actions .btn.btn-text:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.hero .hero-actions .btn.btn-text:hover i,
+.hero .hero-actions .btn.btn-text:focus-visible i {
+  transform: translateX(4px);
+}
