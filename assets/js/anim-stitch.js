@@ -47,8 +47,9 @@
   };
 
   /* ---------------------------------------------------------------
-     Neck: pan (side to side about a vertical axis), then tilt (nod
-     about a horizontal axis).
+     Head: pan (side to side about a vertical axis), then tilt (nod
+     about a horizontal axis through the head's center, where the
+     tilt servo sits). The head circle rotates in place.
      --------------------------------------------------------------- */
   ANIMS['stitch-neck'] = {
     loop: 6,
@@ -68,11 +69,12 @@
       else if (t < 6) tilt = -20 * Math.sin(Math.PI * seg(t, 3, 6));
       var pr = pan * Math.PI / 180;
       // a marker on the pan disc travels around it (top view shown as an ellipse)
-      s.mark.setAttribute('cx', (200 + 40 * Math.sin(pr)).toFixed(1));
-      s.mark.setAttribute('cy', (246 + 9 * Math.cos(pr)).toFixed(1));
+      s.mark.setAttribute('cx', (170 + 40 * Math.sin(pr)).toFixed(1));
+      s.mark.setAttribute('cy', (262 + 8 * Math.cos(pr)).toFixed(1));
       // facing pointer shortens as the head turns away from the viewer's side
       s.face.setAttribute('x2', (250 + 46 * Math.cos(pr)).toFixed(1));
-      s.tilt.setAttribute('transform', PJ.rot(tilt, 200, 195));
+      // tilt axis = center of the head circle
+      s.tilt.setAttribute('transform', PJ.rot(tilt, 170, 165));
       s.state.textContent = t < 3 ? 'Pan: turns side to side' : t < 6 ? 'Tilt: nods' : '';
     }
   };
@@ -133,35 +135,44 @@
   };
 
   /* ---------------------------------------------------------------
-     Head torque (interactive): nod angle and off-center distance.
-     Example values: head mass 500 g, h = 60 mm.
-     Torque (kg·cm) = 0.5 × (6 sin θ + x cos θ), x in cm.
+     Head torque (interactive): nod angle and how far the head's
+     center of mass sits from the tilt pivot at the head's center.
+     The head circle stays in place; only the center-of-mass dot,
+     weight arrow, lever arm and facing line move.
+     Example value: head mass 500 g.
+     Head faces right; x in mm, r = theta in radians:
+       dx = x cos r, dy = x sin r (positive is down; it nods forward)
+       Torque (kg·cm) = 0.5 × (x / 10) × cos r
      --------------------------------------------------------------- */
   function setupTorque(fig) {
     var svg = fig.querySelector('svg');
     var rTh = fig.querySelector('[data-in="theta"]'), rX = fig.querySelector('[data-in="x"]');
-    var head = q(svg, '[data-part="t-head"]'), cg = q(svg, '[data-part="t-cg"]');
+    var cg = q(svg, '[data-part="t-cg"]'), face = q(svg, '[data-part="t-face"]');
     var w = q(svg, '[data-part="t-w"]'), wl = q(svg, '[data-part="t-wl"]');
-    var lever = q(svg, '[data-part="t-lever"]'), stem = q(svg, '[data-part="t-stem"]');
+    var lever = q(svg, '[data-part="t-lever"]'), ll = q(svg, '[data-part="t-ll"]');
     var bar = q(svg, '[data-part="t-bar"]'), num = q(svg, '[data-part="t-num"]');
     var out = fig.querySelector('[data-out="torque"]');
-    var PX = 1.6, PIV = [150, 210], H = 60;
+    // 1.6 px per mm; at x = 40 mm the dot is 64 px out, inside the 84 px head
+    var PX = 1.6, PIV = [150, 130], R = 84, ARROW = 60;
     function draw() {
       var th = +rTh.value, x = +rX.value, r = th * Math.PI / 180;
-      // head center relative to pivot: (x, -h) rotated forward by th
-      var dx = x * Math.cos(r) + H * Math.sin(r), dy = -(H * Math.cos(r) - x * Math.sin(r));
+      var dx = x * Math.cos(r), dy = x * Math.sin(r);
       var cx = PIV[0] + dx * PX, cy = PIV[1] + dy * PX;
-      head.setAttribute('cx', cx.toFixed(1)); head.setAttribute('cy', cy.toFixed(1));
       cg.setAttribute('cx', cx.toFixed(1)); cg.setAttribute('cy', cy.toFixed(1));
-      stem.setAttribute('x2', cx.toFixed(1)); stem.setAttribute('y2', cy.toFixed(1));
       w.setAttribute('x1', cx.toFixed(1)); w.setAttribute('x2', cx.toFixed(1));
-      w.setAttribute('y1', cy.toFixed(1)); w.setAttribute('y2', (cy + 70).toFixed(1));
-      wl.setAttribute('x', (cx + 10).toFixed(1)); wl.setAttribute('y', (cy + 62).toFixed(1));
+      w.setAttribute('y1', cy.toFixed(1)); w.setAttribute('y2', (cy + ARROW).toFixed(1));
+      wl.setAttribute('x', (cx + 14).toFixed(1)); wl.setAttribute('y', (cy + ARROW - 14).toFixed(1));
       lever.setAttribute('x2', cx.toFixed(1));
-      var tq = 0.5 * (6 * Math.sin(r) + (x / 10) * Math.cos(r));
+      ll.style.opacity = x === 0 ? 0 : 1;
+      // facing line nods with the head
+      face.setAttribute('x1', (PIV[0] + R * Math.cos(r)).toFixed(1));
+      face.setAttribute('y1', (PIV[1] + R * Math.sin(r)).toFixed(1));
+      face.setAttribute('x2', (PIV[0] + (R + 40) * Math.cos(r)).toFixed(1));
+      face.setAttribute('y2', (PIV[1] + (R + 40) * Math.sin(r)).toFixed(1));
+      var tq = 0.5 * (x / 10) * Math.cos(r);
       bar.setAttribute('width', Math.max(0, tq / 11 * 160).toFixed(1));
       num.textContent = tq.toFixed(1) + ' kg·cm';
-      out.innerHTML = 'Nod <b>' + th + '°</b> · off-center <b>' + x + ' mm</b> → torque about <b>' + tq.toFixed(1) + ' kg·cm</b> of the 11 kg·cm stall limit';
+      out.innerHTML = 'Nod <b>' + th + '°</b> · weight off-center <b>' + x + ' mm</b> → torque about <b>' + tq.toFixed(1) + ' kg·cm</b> of the 11 kg·cm stall limit';
     }
     rTh.addEventListener('input', draw); rX.addEventListener('input', draw);
     draw();

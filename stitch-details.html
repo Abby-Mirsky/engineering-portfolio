@@ -159,7 +159,7 @@
             </ul>
             <figure class="pj-fig">
               <img src="assets/img/portfolio/stitch/stitch.2.jpeg" alt="The animatronic on a kitchen counter during testing, with tools and cables around it." loading="lazy">
-              <figcaption>Testing on the counter.</figcaption>
+              <figcaption>Testing.</figcaption>
             </figure>
           </div>
           <p>I built the Python code with an AI assistant. I defined the behaviors, tested on hardware and tuned it.</p>
@@ -246,34 +246,38 @@
           <ol class="pj-steps pj-col" style="counter-reset: pj-step 2">
             <li style="margin-bottom:0">
               <h3>Turn and nod</h3>
-              <p>A pan servo turns the head side to side; a tilt servo above it nods. I used an off-the-shelf pan-tilt bracket and designed the printed parts around it.</p>
+              <p>A pan servo turns the head side to side. A tilt servo inside the head, at its center, makes it nod. I used an off-the-shelf pan-tilt bracket and designed the printed parts around it.</p>
             </li>
           </ol>
           <figure class="pj-anim pj-wide" data-anim="stitch-neck">
             <svg class="pj-svg" viewBox="0 0 480 380" role="img" aria-labelledby="nk-t nk-d">
-              <title id="nk-t">Neck: pan then tilt</title>
-              <desc id="nk-d">Side view of the neck stack, bottom to top: body, pan servo, bracket, tilt servo, U-bracket and head. First the pan servo turns the head side to side about a vertical axis, then the tilt servo nods it about a horizontal axis. Both servos are MG996Rs in an aluminum pan-tilt bracket kit.</desc>
+              <title id="nk-t">Head: pan and tilt</title>
+              <desc id="nk-d">Side view. The head sits directly on the body with a small gap. The pan servo is at the top of the body and turns the head side to side about a vertical axis. A short bracket runs from it up into the head, where the tilt servo sits with its axis at the center of the head. The tilt servo nods the head through a U-bracket attached inside the head. Both servos are MG996Rs in an aluminum pan-tilt bracket kit.</desc>
               <defs><marker id="ah-nk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ececec"/></marker></defs>
               <text data-part="state" class="t-good" x="10" y="26" font-size="19">Pan: turns side to side</text>
-              <rect class="dg-shape" x="130" y="300" width="140" height="70" rx="6"/>
-              <rect class="dg-shape" x="165" y="255" width="70" height="45" rx="3" style="fill:rgba(236,236,236,0.2)"/>
-              <ellipse cx="200" cy="246" rx="40" ry="9" fill="none" stroke="#ececec" stroke-width="2"/>
-              <circle data-part="pan-mark" cx="200" cy="255" r="5" fill="#7ddc9a"/>
-              <rect class="dg-shape" x="175" y="218" width="50" height="20" rx="2"/>
-              <rect class="dg-shape" x="165" y="176" width="70" height="40" rx="3" style="fill:rgba(236,236,236,0.2)"/>
-              <circle cx="200" cy="195" r="5" fill="#ececec"/>
+              <!-- body, with the pan servo at its top -->
+              <rect class="dg-shape" x="100" y="262" width="140" height="104" rx="6"/>
+              <rect class="dg-shape" x="135" y="270" width="70" height="34" rx="3" style="fill:rgba(236,236,236,0.2)"/>
+              <ellipse cx="170" cy="262" rx="40" ry="8" fill="none" stroke="#ececec" stroke-width="2"/>
+              <circle data-part="pan-mark" cx="170" cy="270" r="5" fill="#7ddc9a"/>
+              <!-- short bracket from the pan servo up into the head -->
+              <rect class="dg-shape" x="162" y="180" width="16" height="82" rx="2"/>
+              <!-- tilt servo inside the head; its axis is the head's center -->
+              <rect class="dg-shape" x="142" y="150" width="56" height="30" rx="3" style="fill:rgba(236,236,236,0.2)"/>
               <g data-part="tilt">
-                <path class="dg-shape" d="M165 140 V195 H235 V140" style="fill:none"/>
-                <circle class="dg-shape" cx="200" cy="95" r="55"/>
-                <line data-part="facing" x1="250" y1="95" x2="296" y2="95" stroke="#ececec" stroke-width="2.5" marker-end="url(#ah-nk)"/>
+                <path class="dg-shape" d="M134 174 V124 H206 V174" style="fill:none"/>
+                <line x1="170" y1="124" x2="170" y2="86" stroke="#ececec" stroke-width="3"/>
+                <circle class="dg-shape" cx="170" cy="165" r="80" style="fill:rgba(236,236,236,0.06)"/>
+                <line data-part="facing" x1="250" y1="165" x2="296" y2="165" stroke="#ececec" stroke-width="2.5" marker-end="url(#ah-nk)"/>
               </g>
+              <circle cx="170" cy="165" r="5" fill="#ececec"/>
               <g font-size="19">
-                <text x="318" y="70">Head</text>
-                <text x="318" y="148">U-bracket</text><line x1="314" y1="142" x2="238" y2="150" stroke="#ececec" stroke-width="1"/>
-                <text x="318" y="200">Tilt servo</text><line x1="314" y1="194" x2="238" y2="194" stroke="#ececec" stroke-width="1"/>
-                <text x="318" y="236">Bracket</text><line x1="314" y1="230" x2="228" y2="228" stroke="#ececec" stroke-width="1"/>
-                <text x="318" y="282">Pan servo</text><line x1="314" y1="276" x2="238" y2="276" stroke="#ececec" stroke-width="1"/>
-                <text x="318" y="342">Body</text><line x1="314" y1="336" x2="272" y2="336" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="96">Head</text><line x1="314" y1="90" x2="236" y2="120" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="134">U-bracket</text><line x1="314" y1="128" x2="208" y2="136" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="206">Tilt servo</text><line x1="314" y1="200" x2="200" y2="176" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="250">Bracket</text><line x1="314" y1="244" x2="180" y2="250" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="294">Pan servo</text><line x1="314" y1="288" x2="207" y2="287" stroke="#ececec" stroke-width="1"/>
+                <text x="318" y="342">Body</text><line x1="314" y1="336" x2="242" y2="336" stroke="#ececec" stroke-width="1"/>
               </g>
             </svg>
             <div class="pj-anim-bar">
@@ -326,8 +330,8 @@
               <table class="pj-table">
                 <thead><tr><th scope="col">Need</th><th scope="col">Design choice</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Hold the neck servos</th><td>Printed parts designed around an off-the-shelf pan-tilt bracket</td></tr>
-                  <tr><th scope="row">Keep the load on the servos low</th><td>Head centered over the neck</td></tr>
+                  <tr><th scope="row">Hold the head servos</th><td>Printed parts designed around an off-the-shelf pan-tilt bracket</td></tr>
+                  <tr><th scope="row">Keep the load on the servos low</th><td>Tilt servo at the center of the head</td></tr>
                   <tr><th scope="row">Fit the arm</th><td>Shoulder servo in the body, small wrist servo inside the arm</td></tr>
                 </tbody>
               </table>
@@ -369,7 +373,7 @@
               <table class="pj-table">
                 <thead><tr><th scope="col"><span class="visually-hidden">Property</span></th><th scope="col">MG996R</th><th scope="col">SG90</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Used for</th><td>Neck and shoulder</td><td>Wrist</td></tr>
+                  <tr><th scope="row">Used for</th><td>Head and shoulder</td><td>Wrist</td></tr>
                   <tr><th scope="row">Gears</th><td>Metal</td><td>Plastic</td></tr>
                   <tr><th scope="row">Stall torque</th><td>about 11 kg·cm at 6 V</td><td>about 1.6 kg·cm at 6 V</td></tr>
                   <tr><th scope="row">Weight</th><td>about 55 g</td><td>about 9 g</td></tr>
@@ -398,73 +402,82 @@
         <!-- ===== 8. The Engineering ===== -->
         <div id="engineering" class="pj-col pj-section">
           <h2>The Engineering</h2>
-          <h3>Why centering the head matters</h3>
-          <p>The head is centered over the neck, so at rest the servos barely have to hold it up. Torque only builds as it nods.</p>
+          <h3>Why the servo sits at the head's center</h3>
+          <p>The tilt servo holds the head at its center point, so the weight stays close to the axis even as it nods. Torque comes mainly from weight that sits off-center.</p>
 
           <div class="pj-row3">
             <figure class="pj-diagram" style="margin:0;padding:12px">
               <svg class="pj-svg" viewBox="0 0 220 250" role="img" aria-labelledby="c1-t c1-d">
-                <title id="c1-t">Level and centered</title>
-                <desc id="c1-d">The head's weight acts straight down through the tilt pivot, so the torque is about zero.</desc>
-                <defs><marker id="ah-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker></defs>
-                <line x1="110" y1="200" x2="110" y2="110" stroke="#ececec" stroke-width="3"/>
-                <circle class="dg-shape" cx="110" cy="100" r="40"/>
-                <line class="dg-load" x1="110" y1="100" x2="110" y2="236" stroke-width="3" marker-end="url(#ah-c)" opacity="0.9"/>
-                <circle cx="110" cy="200" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
-                <text class="t-load" x="122" y="232" font-size="19">W</text>
-                <text x="110" y="34" font-size="19" text-anchor="middle">τ ≈ 0</text>
+                <title id="c1-t">Level and balanced</title>
+                <desc id="c1-d">The tilt pivot is at the center of the head, directly above the body. The head's weight acts straight down at the pivot, so the torque is about zero.</desc>
+                <defs>
+                  <marker id="ah-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker>
+                  <marker id="ah-cf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ececec"/></marker>
+                </defs>
+                <rect class="dg-shape" x="70" y="186" width="80" height="54" rx="6" style="fill:rgba(236,236,236,0.2)"/>
+                <circle class="dg-shape" cx="110" cy="118" r="56"/>
+                <line class="dg-load" x1="110" y1="118" x2="110" y2="178" stroke-width="3" marker-end="url(#ah-c)" opacity="0.9"/>
+                <circle cx="110" cy="118" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+                <text class="t-load" x="124" y="160" font-size="19">W</text>
+                <text x="110" y="40" font-size="19" text-anchor="middle">τ ≈ 0</text>
               </svg>
-              <figcaption class="pj-caption" style="text-align:center">1. Level and centered: weight passes through the pivot.</figcaption>
+              <figcaption class="pj-caption" style="text-align:center">1. Level and balanced: weight acts at the pivot, τ ≈ 0.</figcaption>
             </figure>
             <figure class="pj-diagram" style="margin:0;padding:12px">
               <svg class="pj-svg" viewBox="0 0 220 250" role="img" aria-labelledby="c2-t c2-d">
-                <title id="c2-t">Nodding by angle theta</title>
-                <desc id="c2-d">The head's center sits a height h above the pivot, so nodding by theta swings it out sideways. The lever arm is h sine theta.</desc>
-                <line x1="110" y1="200" x2="155" y2="122" stroke="#ececec" stroke-width="3"/>
-                <circle class="dg-shape" cx="160" cy="113" r="40"/>
-                <line class="dg-load" x1="160" y1="113" x2="160" y2="200" stroke-width="3" marker-end="url(#ah-c)"/>
-                <circle cx="110" cy="200" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
-                <line x1="110" y1="228" x2="160" y2="228" stroke="#ececec" stroke-width="1.5" stroke-dasharray="4 3"/>
-                <text class="t-load" x="170" y="196" font-size="19">W</text>
-                <text x="10" y="246" font-size="19">h sin θ</text>
-                <text x="110" y="34" font-size="19" text-anchor="middle">τ = mgh sin θ</text>
+                <title id="c2-t">Nodding by angle theta, still balanced</title>
+                <desc id="c2-d">The head nods by theta about the pivot at its center. The head rotates in place and the facing line tilts down, but the weight still acts at the pivot, so the torque stays about zero.</desc>
+                <rect class="dg-shape" x="70" y="186" width="80" height="54" rx="6" style="fill:rgba(236,236,236,0.2)"/>
+                <circle class="dg-shape" cx="110" cy="118" r="56"/>
+                <line x1="168" y1="118" x2="206" y2="118" stroke="#ececec" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <line x1="160.8" y1="141.7" x2="193.4" y2="156.9" stroke="#ececec" stroke-width="2.5" marker-end="url(#ah-cf)"/>
+                <path d="M200 118 A90 90 0 0 1 191.6 156" fill="none" stroke="#ececec" stroke-width="1.5"/>
+                <text x="206" y="146" font-size="19" text-anchor="end">θ</text>
+                <line class="dg-load" x1="110" y1="118" x2="110" y2="178" stroke-width="3" marker-end="url(#ah-c)" opacity="0.9"/>
+                <circle cx="110" cy="118" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+                <text class="t-load" x="124" y="160" font-size="19">W</text>
+                <text x="110" y="40" font-size="19" text-anchor="middle">τ ≈ 0</text>
               </svg>
-              <figcaption class="pj-caption" style="text-align:center">2. Nodding by θ: the center swings out sideways.</figcaption>
+              <figcaption class="pj-caption" style="text-align:center">2. Nodding by θ, still balanced: the head rotates in place, τ ≈ 0.</figcaption>
             </figure>
             <figure class="pj-diagram" style="margin:0;padding:12px">
               <svg class="pj-svg" viewBox="0 0 220 250" role="img" aria-labelledby="c3-t c3-d">
-                <title id="c3-t">Mounted off-center</title>
-                <desc id="c3-d">The head is mounted a distance x in front of the pivot, so the servo fights a torque of m g x even when level.</desc>
-                <path d="M110 200 V150 H150 V140" fill="none" stroke="#ececec" stroke-width="3"/>
-                <circle class="dg-shape" cx="150" cy="100" r="40"/>
-                <line class="dg-load" x1="150" y1="100" x2="150" y2="200" stroke-width="3" marker-end="url(#ah-c)"/>
-                <circle cx="110" cy="200" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
-                <line x1="110" y1="228" x2="150" y2="228" stroke="#ececec" stroke-width="1.5" stroke-dasharray="4 3"/>
-                <text class="t-load" x="160" y="196" font-size="19">W</text>
-                <text x="130" y="248" font-size="19" text-anchor="middle">x</text>
-                <text x="110" y="34" font-size="19" text-anchor="middle">τ = mgx</text>
+                <title id="c3-t">Center of mass off by x</title>
+                <desc id="c3-d">The pivot stays at the center of the head, but the head's center of mass sits a distance x in front of it. The weight acts there, so the servo holds a torque of m g x.</desc>
+                <rect class="dg-shape" x="70" y="186" width="80" height="54" rx="6" style="fill:rgba(236,236,236,0.2)"/>
+                <circle class="dg-shape" cx="110" cy="118" r="56"/>
+                <line x1="110" y1="96" x2="146" y2="96" stroke="#ececec" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <text x="128" y="88" font-size="19" text-anchor="middle">x</text>
+                <line class="dg-load" x1="146" y1="118" x2="146" y2="178" stroke-width="3" marker-end="url(#ah-c)" opacity="0.9"/>
+                <circle cx="146" cy="118" r="4" fill="#ff7a7a"/>
+                <circle cx="110" cy="118" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+                <text class="t-load" x="160" y="160" font-size="19">W</text>
+                <text x="110" y="40" font-size="19" text-anchor="middle">τ = mgx</text>
               </svg>
-              <figcaption class="pj-caption" style="text-align:center">3. Off-center by x: torque even when level.</figcaption>
+              <figcaption class="pj-caption" style="text-align:center">3. Center of mass off by x: τ = mgx.</figcaption>
             </figure>
           </div>
           <p class="pj-caption">Blue circle: the tilt pivot. Red arrow: the head's weight.</p>
 
           <figure class="pj-diagram" data-interactive="stitch-torque">
-            <span class="pj-label-est">Example: head mass 500 g, h = 60 mm</span>
-            <svg class="pj-svg" viewBox="0 0 480 300" role="img" aria-labelledby="tq-t tq-d">
+            <span class="pj-label-est">Example: head mass 500 g</span>
+            <svg class="pj-svg" viewBox="0 0 480 320" role="img" aria-labelledby="tq-t tq-d">
               <title id="tq-t">Head torque</title>
-              <desc id="tq-d">Side view with the tilt pivot. Sliders change the nod angle and how far the head's center sits in front of the pivot. The weight arrow, the lever arm and the torque bar update; the bar compares the torque with the 11 kilogram-centimeter stall limit.</desc>
-              <defs><marker id="ah-tq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker></defs>
-              <line x1="150" y1="40" x2="150" y2="280" stroke="#ececec" stroke-dasharray="3 5" opacity="0.5"/>
-              <line data-part="t-stem" x1="150" y1="210" x2="150" y2="114" stroke="#ececec" stroke-width="3"/>
-              <circle data-part="t-head" class="dg-shape" cx="150" cy="114" r="40"/>
-              <circle data-part="t-cg" cx="150" cy="114" r="4" fill="#ff7a7a"/>
-              <line data-part="t-w" class="dg-load" x1="150" y1="114" x2="150" y2="184" stroke-width="3" marker-end="url(#ah-tq)"/>
-              <text data-part="t-wl" class="t-load" x="160" y="176" font-size="19">W</text>
-              <rect x="128" y="210" width="44" height="40" rx="4" class="dg-shape" style="fill:rgba(236,236,236,0.2)"/>
-              <circle cx="150" cy="210" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
-              <line data-part="t-lever" x1="150" y1="270" x2="150" y2="270" stroke="#ffc857" stroke-width="3"/>
-              <text class="t-friction" x="20" y="292" font-size="19">lever arm (yellow)</text>
+              <desc id="tq-d">Side view of the head, with the tilt pivot at the center of the head and the body directly below. Sliders change the nod angle and how far the head's center of mass sits in front of the pivot. The head stays in place while its facing line nods; the center-of-mass dot, the weight arrow and the yellow lever arm move, and the bar compares the torque with the 11 kilogram-centimeter stall limit.</desc>
+              <defs>
+                <marker id="ah-tq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ff7a7a"/></marker>
+                <marker id="ah-tqf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#ececec"/></marker>
+              </defs>
+              <line x1="150" y1="30" x2="150" y2="296" stroke="#ececec" stroke-dasharray="3 5" opacity="0.5"/>
+              <rect x="105" y="226" width="90" height="50" rx="6" class="dg-shape" style="fill:rgba(236,236,236,0.2)"/>
+              <circle data-part="t-head" class="dg-shape" cx="150" cy="130" r="84"/>
+              <line data-part="t-face" x1="234" y1="130" x2="274" y2="130" stroke="#ececec" stroke-width="2.5" marker-end="url(#ah-tqf)"/>
+              <line data-part="t-w" class="dg-load" x1="150" y1="130" x2="150" y2="190" stroke-width="3" marker-end="url(#ah-tq)"/>
+              <text data-part="t-wl" class="t-load" x="164" y="176" font-size="19">W</text>
+              <circle cx="150" cy="130" r="8" fill="#1f1f1f" stroke="#6fc3ff" stroke-width="3"/>
+              <circle data-part="t-cg" cx="150" cy="130" r="4" fill="#ff7a7a"/>
+              <line data-part="t-lever" x1="150" y1="290" x2="150" y2="290" stroke="#ffc857" stroke-width="3"/>
+              <text data-part="t-ll" class="t-friction" x="20" y="314" font-size="19">lever arm (yellow)</text>
               <text x="300" y="30" font-size="19">Torque vs. stall</text>
               <rect x="300" y="44" width="160" height="22" fill="none" stroke="#ececec" stroke-width="1.5"/>
               <rect data-part="t-bar" x="300" y="44" width="0" height="22" fill="#ff7a7a"/>
@@ -473,10 +486,10 @@
             </svg>
             <div class="pj-controls">
               <label>Nod angle <input type="range" data-in="theta" min="0" max="50" step="1" value="0"></label>
-              <label>Off-center <input type="range" data-in="x" min="0" max="60" step="1" value="0"></label>
+              <label>Weight off-center <input type="range" data-in="x" min="0" max="40" step="1" value="20"></label>
             </div>
             <p class="pj-readout" aria-live="polite" data-out="torque"></p>
-            <figcaption class="pj-caption">Torque (kg·cm) = 0.5 × (6 sin θ + x cos θ), with x in cm. I did not weigh the head. 500 g and 60 mm are examples.</figcaption>
+            <figcaption class="pj-caption">Torque (kg·cm) = 0.5 × x cos θ, with x in cm. I did not weigh the head or measure its balance point. 500 g is an example.</figcaption>
           </figure>
           <p class="pj-takeaway"><i class="bi bi-arrow-right-circle" aria-hidden="true"></i>Centering also helps the pan servo, because the head's mass stays close to the axis it spins around.</p>
 
@@ -536,8 +549,8 @@
           <div class="pj-split">
             <p>I shipped it from Duke to Colorado during a heat wave. PLA parts warped and the electronics stopped working.</p>
             <figure class="pj-fig">
-              <img src="assets/img/portfolio/stitch/stitch.3.jpeg" alt="The back of the head opened up, showing wiring, a servo and orange printed parts inside." loading="lazy">
-              <figcaption>Inside the head: wiring and printed parts.</figcaption>
+              <img src="assets/img/portfolio/stitch/stitch.3.jpeg" alt="The body opened up, showing wiring, a servo and orange printed parts inside." loading="lazy">
+              <figcaption>Inside the body: wiring and printed parts.</figcaption>
             </figure>
           </div>
           <figure class="pj-diagram">
@@ -572,7 +585,8 @@
           <div class="pj-change">
             <h3>What I'd change</h3>
             <ul>
-              <li>Use a larger servo supply.</li>
+              <li>Print the enclosure in PETG or ASA instead of PLA, so it can handle more heat.</li>
+              <li>Use a larger servo supply, sized for more than one servo stalling at once.</li>
               <li>Ship it in a foam insert.</li>
             </ul>
           </div>
@@ -589,16 +603,16 @@
               <figcaption>The finished animatronic.</figcaption>
             </figure>
             <figure class="pj-fig">
-              <a href="assets/img/portfolio/stitch/stitch.2.jpeg" class="glightbox" data-gallery="stitch" data-title="Testing on the counter.">
+              <a href="assets/img/portfolio/stitch/stitch.2.jpeg" class="glightbox" data-gallery="stitch" data-title="Testing.">
                 <img src="assets/img/portfolio/stitch/stitch.2.jpeg" alt="The animatronic on a counter with tools and cables." loading="lazy">
               </a>
-              <figcaption>Testing on the counter.</figcaption>
+              <figcaption>Testing.</figcaption>
             </figure>
             <figure class="pj-fig">
-              <a href="assets/img/portfolio/stitch/stitch.3.jpeg" class="glightbox" data-gallery="stitch" data-title="Inside the head.">
-                <img src="assets/img/portfolio/stitch/stitch.3.jpeg" alt="The opened head showing wiring and printed parts." loading="lazy">
+              <a href="assets/img/portfolio/stitch/stitch.3.jpeg" class="glightbox" data-gallery="stitch" data-title="Inside the body.">
+                <img src="assets/img/portfolio/stitch/stitch.3.jpeg" alt="The opened body showing wiring and printed parts." loading="lazy">
               </a>
-              <figcaption>Inside the head.</figcaption>
+              <figcaption>Inside the body.</figcaption>
             </figure>
           </div>
         </div>
