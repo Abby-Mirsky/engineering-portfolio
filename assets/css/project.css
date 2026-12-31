@@ -1961,3 +1961,15 @@
 .hero .hero-actions .btn.btn-text:focus-visible i {
   transform: translateX(4px);
 }
+
+/* Hero buttons: red text with thin letter outlines */
+.hero .hero-actions .btn.btn-primary,
+.hero .hero-actions .btn.btn-primary:hover {
+  color: #980000;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 -1px 0 #000, 0 1px 0 #000, -1px 0 0 #000, 1px 0 0 #000;
+}
+.hero .hero-actions .btn.btn-outline,
+.hero .hero-actions .btn.btn-outline:hover {
+  color: #980000;
+  text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff, 0 -1px 0 #fff, 0 1px 0 #fff, -1px 0 0 #fff, 1px 0 0 #fff;
+}
